@@ -90,6 +90,7 @@ export const FAQ_TEXT = {
 export const faqItems = (lang, b) => ({
   hu: [
     { q: 'Van recepció?', a: 'Nincs. Önálló apartmanházak vagyunk, 0–24 órás recepció nincs, és mi sem lakunk a házban. Érkezéskor és távozáskor személyesen találkozunk, közben telefonon (+36 70 540 1107) érhető el minket.' },
+    { q: 'Milyen nyelven tudunk beszélni?', a: 'Magyarul, angolul és németül is szívesen beszélünk Önnel telefonon.' },
     { q: 'Hogyan tudok foglalni?', a: 'A Foglalás oldalon online, telefonon (+36 70 540 1107) vagy e-mailben (apartmanhazaksiofok@gmail.com). Booking.com-on, Airbnb-n és Szállás.hu-n is megtalál minket. Közvetlen foglalásnál a foglalás az 50% előleg beérkezésével válik véglegessé.' },
     { q: 'Mik a lemondási feltételek?', a: `${b.cancelDesc}. A határidők az érkezés napjától számítanak.` },
     { q: 'Hogyan lehet fizetni?', a: 'Átutalással vagy készpénzzel, forintban vagy euróban. Euróban történő átutalásnál az átfutási idő miatt a teljes összeget legkésőbb 5 nappal érkezés előtt kell kifizetni. Bankkártya-terminálunk nincs. Euróban történő készpénzes fizetésnél a visszajárót forintban tudjuk adni.' },
@@ -112,6 +113,7 @@ export const faqItems = (lang, b) => ({
   ],
   en: [
     { q: 'Is there a reception?', a: 'No. We are independent apartment houses with no 24-hour reception, and we do not live in the house. We meet you in person on arrival and departure, and you can reach us by phone (+36 70 540 1107) during your stay.' },
+    { q: 'Which languages do you speak?', a: 'We are happy to talk to you in Hungarian, English or German on the phone.' },
     { q: 'How can I book?', a: 'Online on our Booking page, by phone (+36 70 540 1107) or by e-mail (apartmanhazaksiofok@gmail.com). You can also find us on Booking.com, Airbnb and Szallas.hu. For direct bookings the reservation is confirmed once the 50% deposit arrives.' },
     { q: 'What is the cancellation policy?', a: `${b.cancelDesc}. Deadlines are counted from the day of arrival.` },
     { q: 'How can I pay?', a: 'By bank transfer or in cash, in HUF or EUR. For transfers in euros, the full amount must be paid at least 5 days before arrival because of the transfer time. We have no card terminal. If you pay cash in euros, we can only give change in forints.' },
@@ -134,6 +136,7 @@ export const faqItems = (lang, b) => ({
   ],
   de: [
     { q: 'Gibt es eine Rezeption?', a: 'Nein. Wir sind eigenständige Apartmenthäuser ohne 24-Stunden-Rezeption und wohnen nicht im Haus. Bei An- und Abreise treffen wir Sie persönlich, während des Aufenthalts sind wir telefonisch erreichbar (+36 70 540 1107).' },
+    { q: 'Welche Sprachen sprechen Sie?', a: 'Am Telefon sprechen wir gerne Ungarisch, Englisch oder Deutsch mit Ihnen.' },
     { q: 'Wie kann ich buchen?', a: 'Online auf unserer Buchungsseite, telefonisch (+36 70 540 1107) oder per E-Mail (apartmanhazaksiofok@gmail.com). Sie finden uns auch auf Booking.com, Airbnb und Szallas.hu. Bei Direktbuchung ist die Reservierung mit Eingang der Anzahlung von 50 % bestätigt.' },
     { q: 'Wie sind die Stornobedingungen?', a: `${b.cancelDesc}. Die Fristen zählen ab dem Anreisetag.` },
     { q: 'Wie kann ich bezahlen?', a: 'Per Überweisung oder bar, in HUF oder EUR. Bei Überweisung in Euro muss wegen der Laufzeit der volle Betrag spätestens 5 Tage vor Anreise bezahlt sein. Ein Kartenterminal haben wir nicht. Bei Barzahlung in Euro können wir das Wechselgeld nur in Forint geben.' },
@@ -156,6 +159,7 @@ export const faqItems = (lang, b) => ({
   ],
   pl: [
     { q: 'Czy jest recepcja?', a: 'Nie. Jesteśmy samodzielnymi domami apartamentowymi, bez całodobowej recepcji, i nie mieszkamy w domu. Spotykamy się osobiście przy przyjeździe i wyjeździe, a w trakcie pobytu jesteśmy dostępni telefonicznie (+36 70 540 1107).' },
+    { q: 'W jakich językach można się porozumieć?', a: 'Telefonicznie chętnie porozmawiamy po węgiersku, angielsku lub niemiecku.' },
     { q: 'Jak mogę zarezerwować?', a: 'Online na stronie Rezerwacja, telefonicznie (+36 70 540 1107) lub e-mailem (apartmanhazaksiofok@gmail.com). Jesteśmy też na Booking.com, Airbnb i Szallas.hu. Przy rezerwacji bezpośredniej rezerwacja jest potwierdzona po wpłacie zaliczki 50%.' },
     { q: 'Jakie są warunki anulowania?', a: `${b.cancelDesc}. Terminy liczone są od dnia przyjazdu.` },
     { q: 'Jak można zapłacić?', a: 'Przelewem lub gotówką, w HUF lub EUR. Przy przelewie w euro, ze względu na czas realizacji, całą kwotę należy zapłacić najpóźniej 5 dni przed przyjazdem. Nie mamy terminala płatniczego. Przy płatności gotówką w euro resztę wydajemy w forintach.' },
@@ -178,6 +182,7 @@ export const faqItems = (lang, b) => ({
   ],
   sk: [
     { q: 'Je tam recepcia?', a: 'Nie. Sme samostatné apartmánové domy bez 24-hodinovej recepcie a v dome nebývame. Pri príchode a odchode sa stretneme osobne, počas pobytu sme k dispozícii telefonicky (+36 70 540 1107).' },
+    { q: 'V akých jazykoch sa dohovoríme?', a: 'Telefonicky s vami radi hovoríme po maďarsky, anglicky alebo nemecky.' },
     { q: 'Ako môžem rezervovať?', a: 'Online na stránke Rezervácia, telefonicky (+36 70 540 1107) alebo e-mailom (apartmanhazaksiofok@gmail.com). Nájdete nás aj na Booking.com, Airbnb a Szallas.hu. Pri priamej rezervácii je rezervácia potvrdená po prijatí 50 % zálohy.' },
     { q: 'Aké sú storno podmienky?', a: `${b.cancelDesc}. Lehoty sa počítajú odo dňa príchodu.` },
     { q: 'Ako sa dá platiť?', a: 'Bankovým prevodom alebo v hotovosti, v HUF alebo EUR. Pri prevode v eurách treba pre dobu spracovania uhradiť celú sumu najneskôr 5 dní pred príchodom. Platobný terminál nemáme. Pri platbe v hotovosti v eurách vydávame len vo forintoch.' },

@@ -98,7 +98,7 @@ export const APARTMENTS = {
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
       { id: 'kek', name: 'Kék Apartman', color: '#3B6B9E', beds: '4 fő · 40m² · emeleti · erkély', floor: '2 hálószobás · különálló konyhával',
         hero: `/img/miro/miro-kek-nappali-cp.webp`,
-        images: [`/img/miro/miro-kek-agy.webp`,`/img/miro/miro-kek-nappali2.webp`,`/img/miro/miro-kek-single-cp.webp`,`/img/miro/miro-kek-konyha-cp.webp`,`/img/miro/miro-kek-wc.webp`,`/img/miro/miro-kek-relax.webp`,`/img/miro/miro-kek-hajocp.webp`,`/img/miro/miro-kek-reggeli.webp`],
+        images: [`/img/miro/miro-kek-agy.webp`,`/img/miro/miro-kek-nappali2.webp`,`/img/miro/miro-kek-single-cp.webp`,`/img/miro/miro-kek-konyha-cp.webp`,`/img/miro/miro-kek-wc.webp`,`/img/miro/miro-kek-relax.webp`,`/img/miro/miro-kek-hajocp.webp`,`/img/miro/miro-kek-reggeli.webp`,`/img/miro/miro-kek-alaprajz.webp`],
         amenities: ['Kád', 'Felszerelt konyha', 'Különálló konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
     ],
   },

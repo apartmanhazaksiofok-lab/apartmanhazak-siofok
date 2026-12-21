@@ -90,7 +90,7 @@ export const APARTMENTS = {
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma', 'Mosógép'] },
       { id: 'barna', name: 'Barna Apartman', color: '#8B6914', beds: '4 fő · 40m² · földszinti · terasz', floor: '2 hálószobás · hűvös terasz',
         hero: `/img/miro/miro-barna-asztal-cp.webp`,
-        images: [`/img/miro/miro-barna-etkezo.webp`,`/img/miro/miro-barna-furdo-cp-2.webp`,`/img/miro/miro-barna-konyha.webp`,`/img/miro/miroablak.webp`,`/img/miro/mirokertjo.webp`,`/img/miro/miroparkolo.webp`,`/img/miro/miroterasz.webp`,`/img/miro/miro-barna-furdo-cp.webp`,`/img/miro/miro-barna-singlecp.webp`,`/img/miro/miro-barna-doublecp.webp`],
+        images: [`/img/miro/miro-barna-etkezo.webp`,`/img/miro/miro-barna-furdo-cp-2.webp`,`/img/miro/miro-barna-konyha.webp`,`/img/miro/miroablak.webp`,`/img/miro/mirokertjo.webp`,`/img/miro/miroparkolo.webp`,`/img/miro/miroterasz.webp`,`/img/miro/miro-barna-furdo-cp.webp`,`/img/miro/miro-barna-singlecp.webp`,`/img/miro/miro-barna-doublecp.webp`,`/img/miro/miro-barna-alaprajz.webp`],
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
       { id: 'szurke', name: 'Szürke Apartman', color: '#7A8B8B', beds: '4 fő · 40m² · emeleti · erkély', floor: '2 hálószobás · nagy nappalival',
         hero: `/img/miro/miro-szurke-double-cp.webp`,

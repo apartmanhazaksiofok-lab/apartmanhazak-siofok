@@ -108,7 +108,7 @@ export const faqItems = (lang, b) => ({
     { q: 'Van babaágy és etetőszék?', a: 'Igen, korlátozott számban van babaágy, etetőszék, fellépő, WC-szűkítő, valamint pléd és lepedő hozzá. Ingyenesek, de kérjük, foglaláskor jelezze, hogy biztosan legyen.' },
     { q: 'Milyen messze van a strand?', a: 'A Miro Ház 150 m-re, a Dali Ház 200 m-re van az ingyenes Aranyparti szabadstrandtól. Bolt 100 m-re, buszmegálló 50 m-re található.' },
     { q: 'Szabad dohányozni?', a: 'Az apartmanokban tilos. Dohányozni csak a teraszon lehet, csukott ajtó mellett, hamutálat használva.' },
-    { q: 'Van grill és játszótér?', a: 'Igen, mindkét házban van közös kerti grill, a Miro Házban játszótér, mindkettőben homokozó. Kérjük, használat után a grillt tisztán hagyják.' },
+    { q: 'Van grill és játszótér?', a: 'Igen, mindkét házban van közös kerti grill, a Miro Házban játszótér, mindkettőben homokozó. Kérjük, használat után a grillt tisztán hagyják, a játszóteret rendeltetésszerűen használják, és a játékokat pakolják el.' },
   ],
   en: [
     { q: 'Is there a reception?', a: 'No. We are independent apartment houses with no 24-hour reception, and we do not live in the house. We meet you in person on arrival and departure, and you can reach us by phone (+36 70 540 1107) during your stay.' },
@@ -130,7 +130,7 @@ export const faqItems = (lang, b) => ({
     { q: 'Do you have a baby cot and high chair?', a: 'Yes, in limited numbers: baby cot, high chair, step stool, toilet seat reducer, plus blanket and sheet. They are free of charge, but please request them when booking.' },
     { q: 'How far is the beach?', a: 'Miro House is 150 m and Dali House 200 m from the free Golden Shore (Aranypart) beach. A shop is 100 m and a bus stop 50 m away.' },
     { q: 'Is smoking allowed?', a: 'Not inside the apartments. Smoking is allowed on the terrace only, with the door closed and using an ashtray.' },
-    { q: 'Is there a barbecue and playground?', a: 'Yes, both houses have a shared garden barbecue, Miro House has a playground and both have a sandpit. Please leave the barbecue clean after use.' },
+    { q: 'Is there a barbecue and playground?', a: 'Yes, both houses have a shared garden barbecue, Miro House has a playground and both have a sandpit. Please leave the barbecue clean after use, use the playground as intended and put the toys away.' },
   ],
   de: [
     { q: 'Gibt es eine Rezeption?', a: 'Nein. Wir sind eigenständige Apartmenthäuser ohne 24-Stunden-Rezeption und wohnen nicht im Haus. Bei An- und Abreise treffen wir Sie persönlich, während des Aufenthalts sind wir telefonisch erreichbar (+36 70 540 1107).' },
@@ -152,7 +152,7 @@ export const faqItems = (lang, b) => ({
     { q: 'Gibt es Babybett und Hochstuhl?', a: 'Ja, in begrenzter Zahl: Babybett, Hochstuhl, Tritthocker, WC-Sitzverkleinerer sowie Decke und Laken. Kostenlos, bitte bei der Buchung angeben.' },
     { q: 'Wie weit ist der Strand?', a: 'Das Miro Haus liegt 150 m, das Dali Haus 200 m vom kostenlosen Strand am Goldenen Ufer (Aranypart). Laden 100 m, Bushaltestelle 50 m.' },
     { q: 'Darf man rauchen?', a: 'In den Apartments nicht. Rauchen nur auf der Terrasse, bei geschlossener Tür und mit Aschenbecher.' },
-    { q: 'Gibt es Grill und Spielplatz?', a: 'Ja, beide Häuser haben einen gemeinsamen Gartengrill, das Miro Haus einen Spielplatz, beide einen Sandkasten. Bitte den Grill nach Gebrauch sauber hinterlassen.' },
+    { q: 'Gibt es Grill und Spielplatz?', a: 'Ja, beide Häuser haben einen gemeinsamen Gartengrill, das Miro Haus einen Spielplatz, beide einen Sandkasten. Bitte den Grill nach Gebrauch sauber hinterlassen, den Spielplatz bestimmungsgemäß nutzen und die Spielsachen wegräumen.' },
   ],
   pl: [
     { q: 'Czy jest recepcja?', a: 'Nie. Jesteśmy samodzielnymi domami apartamentowymi, bez całodobowej recepcji, i nie mieszkamy w domu. Spotykamy się osobiście przy przyjeździe i wyjeździe, a w trakcie pobytu jesteśmy dostępni telefonicznie (+36 70 540 1107).' },
@@ -174,7 +174,7 @@ export const faqItems = (lang, b) => ({
     { q: 'Czy jest łóżeczko i krzesełko do karmienia?', a: 'Tak, w ograniczonej liczbie: łóżeczko, krzesełko do karmienia, podest, nakładka na WC oraz kocyk i prześcieradło. Bezpłatnie, prosimy zgłosić przy rezerwacji.' },
     { q: 'Jak daleko jest plaża?', a: 'Dom Miro jest 150 m, a Dom Dali 200 m od bezpłatnej plaży Złotego Brzegu (Aranypart). Sklep 100 m, przystanek 50 m.' },
     { q: 'Czy można palić?', a: 'W apartamentach nie. Palenie tylko na tarasie, przy zamkniętych drzwiach i z popielniczką.' },
-    { q: 'Czy jest grill i plac zabaw?', a: 'Tak, w obu domach jest wspólny grill ogrodowy, w Domu Miro plac zabaw, w obu piaskownica. Prosimy zostawić grill czysty po użyciu.' },
+    { q: 'Czy jest grill i plac zabaw?', a: 'Tak, w obu domach jest wspólny grill ogrodowy, w Domu Miro plac zabaw, w obu piaskownica. Prosimy zostawić grill czysty po użyciu, korzystać z placu zabaw zgodnie z przeznaczeniem i odkładać zabawki na miejsce.' },
   ],
   sk: [
     { q: 'Je tam recepcia?', a: 'Nie. Sme samostatné apartmánové domy bez 24-hodinovej recepcie a v dome nebývame. Pri príchode a odchode sa stretneme osobne, počas pobytu sme k dispozícii telefonicky (+36 70 540 1107).' },
@@ -196,7 +196,7 @@ export const faqItems = (lang, b) => ({
     { q: 'Máte detskú postieľku a stoličku na kŕmenie?', a: 'Áno, v obmedzenom počte: detská postieľka, stolička na kŕmenie, stupienok, redukcia na WC, deka a plachta. Zadarmo, prosíme, uveďte pri rezervácii.' },
     { q: 'Ako ďaleko je pláž?', a: 'Dom Miro je 150 m a Dom Dali 200 m od bezplatnej pláže Zlatý breh (Aranypart). Obchod 100 m, zastávka 50 m.' },
     { q: 'Môže sa fajčiť?', a: 'V apartmánoch nie. Fajčiť sa dá len na terase, pri zatvorených dverách a s popolníkom.' },
-    { q: 'Je tam gril a ihrisko?', a: 'Áno, oba domy majú spoločný záhradný gril, Dom Miro ihrisko, oba pieskovisko. Prosíme, nechajte gril po použití čistý.' },
+    { q: 'Je tam gril a ihrisko?', a: 'Áno, oba domy majú spoločný záhradný gril, Dom Miro ihrisko, oba pieskovisko. Prosíme, nechajte gril po použití čistý, ihrisko používajte na určený účel a hračky upracte.' },
   ],
 }[lang]);
 

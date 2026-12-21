@@ -109,7 +109,7 @@ export const APARTMENTS = {
     apartments: [
       { id: 'bezs', name: 'Bézs Apartman', color: '#C4A882', beds: '6 fő · 60m² · emeleti · 2 erkély', floor: '3 hálószobás',
         hero: `/img/dali/dalibezsnappali.webp`,
-        images: [`/img/dali/dalibbezsagykeppel.webp`,`/img/dali/dalibezsdupla.webp`,`/img/dali/dalibezssingle.webp`,`/img/dali/dalibezsebedlo.webp`,`/img/dali/dalibezskonyha.webp`,`/img/dali/dalibezsfurdo.webp`,`/img/dali/dalibezsbejarat.webp`,`/img/dali/dalikert.webp`,`/img/dali/daligrill.webp`],
+        images: [`/img/dali/dalibbezsagykeppel.webp`,`/img/dali/dalibezsdupla.webp`,`/img/dali/dalibezssingle.webp`,`/img/dali/dalibezsebedlo.webp`,`/img/dali/dalibezskonyha.webp`,`/img/dali/dalibezsfurdo.webp`,`/img/dali/dalibezsbejarat.webp`,`/img/dali/dalikert.webp`,`/img/dali/daligrill.webp`,`/img/dali/dalibezsalaprajz.webp`],
         amenities: ['Kád', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Légkondicionálás', 'Parkolás'] },
       { id: 'lila', name: 'Lila Apartman', color: '#7B4D8E', beds: '4 fő · 50m² · emeleti', floor: '2 hálószobás',
         hero: `/img/dali/dalililaagyjoo.webp`,

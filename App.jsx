@@ -86,7 +86,7 @@ export const APARTMENTS = {
     apartments: [
       { id: 'sarga', name: 'Sárga Apartman', color: '#E8B930', beds: '4 fő · 40m² · földszinti · terasz', floor: '2 hálószobás · kilátással a játszótérre', imgPos: 'center 52%',
         hero: `/img/miro/sargadouble.webp`,
-        images: [`/img/miro/miro-sarga-ebedlo-cp.webp`,`/img/miro/miro-sarga-single-cp.webp`,`/img/miro/miro-sarga-konyha-cp.webp`,`/img/miro/miro-sarga-halak-cp.webp`,`/img/miro/miro-sarga-tv-cp.webp`,`/img/miro/sargafurdo.webp`],
+        images: [`/img/miro/miro-sarga-ebedlo-cp.webp`,`/img/miro/miro-sarga-single-cp.webp`,`/img/miro/miro-sarga-konyha-cp.webp`,`/img/miro/miro-sarga-halak-cp.webp`,`/img/miro/miro-sarga-tv-cp.webp`,`/img/miro/sargafurdo.webp`,`/img/miro/miro-sarga-alaprajz.webp`],
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma', 'Mosógép'] },
       { id: 'barna', name: 'Barna Apartman', color: '#8B6914', beds: '4 fő · 40m² · földszinti · terasz', floor: '2 hálószobás · hűvös terasz',
         hero: `/img/miro/miro-barna-asztal-cp.webp`,

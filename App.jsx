@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { FaqSection, EquipmentModal, EQUIPMENT } from './faq.jsx';
+import { LegalSection, legalText } from './legal.jsx';
 
 
 
@@ -254,6 +255,7 @@ const ContactForm = ({ t }) => {
       <input placeholder={t.contact.email} value={form.email} onChange={(e) => set('email', e.target.value)} style={inputStyle} />
       <textarea placeholder={t.contact.msg} value={form.message} onChange={(e) => set('message', e.target.value)} rows={8} style={{ ...inputStyle, resize: 'vertical' }} />
       {status === 'error' && <p style={{ color: '#e74c3c', fontSize: 13, fontFamily: 'var(--body)' }}>Hiba történt. Kérjük próbálja újra.</p>}
+      <p style={{ fontSize: 12, color: '#888', fontFamily: 'var(--body)' }}>{t.flag === '🇭🇺' ? 'Az adatait az ' : 'We handle your data as described in our '}<a href="#adatvedelem" style={{ color: '#2e86c1' }}>{t.flag === '🇭🇺' ? 'adatkezelési tájékoztató' : 'privacy policy'}</a>{t.flag === '🇭🇺' ? ' szerint kezeljük.' : '.'}</p>
       <button onClick={handleSubmit} disabled={status === 'sending'} style={{ ...btnPrimary, width: '100%', padding: '14px', fontSize: 16, opacity: status === 'sending' ? 0.7 : 1 }}>
         {status === 'sending' ? '⏳ Küldés...' : t.contact.send}
       </button>
@@ -536,7 +538,7 @@ const ReviewsSection = ({ t, lang }) => {
   );
 };
 
-const SECTION_IDS = ['home', 'miro', 'dali', 'booking', 'area', 'galeria', 'faq', 'contact'];
+const SECTION_IDS = ['home', 'miro', 'dali', 'booking', 'area', 'galeria', 'faq', 'contact', 'impresszum', 'adatvedelem'];
 const sectionFromHash = () => { const h = window.location.hash.replace('#', ''); return SECTION_IDS.includes(h) ? h : 'home'; };
 
 export default function App() {
@@ -856,6 +858,12 @@ export default function App() {
       )}
       {equipmentOpen && <EquipmentModal lang={lang} onClose={() => setEquipmentOpen(false)} />}
 
+      {(activeSection === 'impresszum' || activeSection === 'adatvedelem') && (
+        <div style={{ paddingTop: infoBarHeight + 60 }}>
+          <LegalSection lang={lang} which={activeSection} />
+        </div>
+      )}
+
       {/* CONTACT */}
       {activeSection === 'contact' && (
         <div style={{ paddingTop: infoBarHeight + 60 }}>
@@ -949,6 +957,11 @@ export default function App() {
       <footer style={{ background: '#0f1a26', color: '#fff8', padding: '32px 24px', textAlign: 'center', fontFamily: 'var(--body)', fontSize: 13 }}>
         <p>{t.footer}</p>
         <p style={{ marginTop: 6, opacity: 0.5 }}>8600 Siófok, Szent László utca 119 (Miro) · 150 (Dali)</p>
+        <p style={{ marginTop: 10 }}>
+          <a href="#impresszum" onClick={(e) => { e.preventDefault(); setActiveSection('impresszum'); }} style={{ color: '#adc8e0' }}>{legalText(lang).footerImpresszum}</a>
+          {' · '}
+          <a href="#adatvedelem" onClick={(e) => { e.preventDefault(); setActiveSection('adatvedelem'); }} style={{ color: '#adc8e0' }}>{legalText(lang).footerPrivacy}</a>
+        </p>
       </footer>
 
       <ChatWidget />

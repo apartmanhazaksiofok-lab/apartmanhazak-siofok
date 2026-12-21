@@ -1,6 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
 
-const BASE = 'https://www.apartmanhazaksiofok.hu/static/img';
 
 
 
@@ -80,47 +79,47 @@ const T = {
 const APARTMENTS = {
   miro: {
     name: 'Miro Ház', distance: '150m a szabad strandtól', description: 'Modern épület klasszikus részletekkel, 4 apartman két szinten.',
-    exterior: `${BASE}/house-miro/exterior-thumb-960.jpg`, priceFrom: '35 000 Ft/éj',
+    exterior: `/img/miro/miro-kulso.webp`, priceFrom: '35 000 Ft/éj',
     features: ['Zárt parkolás', 'WiFi', 'Kerti grillezés', 'Homokozó', 'Légkondicionálás'],
     apartments: [
       { id: 'sarga', name: 'Sárga Apartman', color: '#E8B930', beds: '4 fő · 40m² · földszinti · terasz', floor: '2 hálószobás · kilátással a játszótérre', imgPos: 'center 20%',
-        hero: `https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/sarga/SargaDouble.png`,
-        images: [`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/sarga/miro_sarga_ebedlo_CP.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/sarga/miro_sarga_single_CP.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/sarga/miro_sarga_konyha_cp.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/sarga/miro_sarga_halak_cp.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/sarga/miro_sarga_tv_CP.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/sarga/SargaFurdo.png`],
+        hero: `/img/miro/sargadouble.webp`,
+        images: [`/img/miro/miro-sarga-ebedlo-cp.webp`,`/img/miro/miro-sarga-single-cp.webp`,`/img/miro/miro-sarga-konyha-cp.webp`,`/img/miro/miro-sarga-halak-cp.webp`,`/img/miro/miro-sarga-tv-cp.webp`,`/img/miro/sargafurdo.webp`],
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
       { id: 'barna', name: 'Barna Apartman', color: '#8B6914', beds: '4 fő · 40m² · földszinti · terasz', floor: '2 hálószobás · hűvös terasz',
-        hero: `https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/barna/miro_barna_asztal_cp.png`,
-        images: [`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/barna/miro_barna_etkezo.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/barna/miro_barna_furdo_cp.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/barna/miro_barna_konyha.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/barna/miroablak.jpg`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/barna/mirojatszoterJo.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/barna/mirokertjo.PNG`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/barna/miroparkolo.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/barna/miroterasz.jpg`,`https://raw.githubusercontent.com/apartmanhazaksiofok-lab/apartmanhazak-siofok/main/miro_barna_furdo_cp.png`,`https://raw.githubusercontent.com/apartmanhazaksiofok-lab/apartmanhazak-siofok/main/miro_barna_singleCP.png`,`https://raw.githubusercontent.com/apartmanhazaksiofok-lab/apartmanhazak-siofok/main/miro_barna_doublecp.png`],
+        hero: `/img/miro/miro-barna-asztal-cp.webp`,
+        images: [`/img/miro/miro-barna-etkezo.webp`,`/img/miro/miro-barna-furdo-cp-2.webp`,`/img/miro/miro-barna-konyha.webp`,`/img/miro/miroablak.webp`,`/img/miro/jatszoter.webp`,`/img/miro/mirokertjo.webp`,`/img/miro/miroparkolo.webp`,`/img/miro/miroterasz.webp`,`/img/miro/miro-barna-furdo-cp.webp`,`/img/miro/miro-barna-singlecp.webp`,`/img/miro/miro-barna-doublecp.webp`],
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
       { id: 'szurke', name: 'Szürke Apartman', color: '#7A8B8B', beds: '4 fő · 40m² · emeleti · erkély', floor: '2 hálószobás · nagy nappalival',
-        hero: `https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/szurke/miro_szurke_double_CP.png`,
-        images: [`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/szurke/miro_szurke_double_CP2.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/szurke/miro_szzurke_single4_CP.png`,`https://raw.githubusercontent.com/apartmanhazaksiofok-lab/apartmanhazak-siofok/main/miro_szurke_konyha_CP.png`,`https://raw.githubusercontent.com/apartmanhazaksiofok-lab/apartmanhazak-siofok/main/miro_szurke_furdoCP.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/szurke/miro_szurke_konyhablak_CP.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/szurke/miro_szurke_fotel_CP.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/szurke/miro_szurke_siraly_CP.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/szurke/Miro_szruke_BEACH.jpg`,`https://raw.githubusercontent.com/apartmanhazaksiofok-lab/apartmanhazak-siofok/main/miro_szurke_Reggeli.png`],
+        hero: `/img/miro/miro-szurke-double-cp.webp`,
+        images: [`/img/miro/miro-szurke-double-cp2.webp`,`/img/miro/miro-szzurke-single4-cp.webp`,`/img/miro/miro-szurke-konyha-cp.webp`,`/img/miro/miro-szurke-furdocp.webp`,`/img/miro/miro-szurke-konyhablak-cp.webp`,`/img/miro/miro-szurke-fotel-cp.webp`,`/img/miro/miro-szurke-siraly-cp.webp`,`/img/miro/miro-szruke-beach.webp`,`/img/miro/miro-szurke-reggeli.webp`],
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
       { id: 'kek', name: 'Kék Apartman', color: '#3B6B9E', beds: '4 fő · 40m² · emeleti · erkély', floor: '2 hálószobás · különálló konyhával',
-        hero: `https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/kek/miro_kek_nappali_CP.png`,
-        images: [`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/kek/MIRO_KEK_agy.jpg`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/kek/miro_kek_nappali2.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/kek/miro_kek_single_cp.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/kek/miro_kek_konyha_cp.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/kek/miro_kek_wc.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/kek/miro_kek_relax.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/kek/miro_kek_hajoCP.png`,`https://raw.githubusercontent.com/apartmanhazaksiofok-lab/apartmanhazak-siofok/main/miro_kek_reggeli.png`],
+        hero: `/img/miro/miro-kek-nappali-cp.webp`,
+        images: [`/img/miro/miro-kek-agy.webp`,`/img/miro/miro-kek-nappali2.webp`,`/img/miro/miro-kek-single-cp.webp`,`/img/miro/miro-kek-konyha-cp.webp`,`/img/miro/miro-kek-wc.webp`,`/img/miro/miro-kek-relax.webp`,`/img/miro/miro-kek-hajocp.webp`,`/img/miro/miro-kek-reggeli.webp`],
         amenities: ['Kád', 'Felszerelt konyha', 'Különálló konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
     ],
   },
   dali: {
     name: 'Dali Ház', distance: '200m a szabad strandtól', description: 'Mediterrán jellegű épület, különálló házakkal a kertben.',
-    exterior: `${BASE}/house-dali/exterior-thumb-960.jpg`, priceFrom: '30 000 Ft/éj',
+    exterior: `/img/dali/dali-kulso.webp`, priceFrom: '30 000 Ft/éj',
     features: ['WiFi', 'Kerti grillezés', 'Homokozó', 'Teraszok', 'Erkélyek'],
     apartments: [
       { id: 'bezs', name: 'Bézs Apartman', color: '#C4A882', beds: '6 fő · 60m² · emeleti · 2 erkély', floor: '3 hálószobás',
-        hero: `https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/bezs/daliBezsNappali.PNG`,
-        images: [`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/bezs/DALIbBEZSaGYkEPPEL.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/bezs/DaliBezsDupla.PNG`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/bezs/DaliBezsSingle.PNG`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/bezs/DaliBezsEbedlo.PNG`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/bezs/DaliBezsKonyha.PNG`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/bezs/DaliBezsFurdo.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/bezs/DaliBezsBejarat.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/bezs/DaliKert.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/bezs/DaliGrill.jpg`],
+        hero: `/img/dali/dalibezsnappali.webp`,
+        images: [`/img/dali/dalibbezsagykeppel.webp`,`/img/dali/dalibezsdupla.webp`,`/img/dali/dalibezssingle.webp`,`/img/dali/dalibezsebedlo.webp`,`/img/dali/dalibezskonyha.webp`,`/img/dali/dalibezsfurdo.webp`,`/img/dali/dalibezsbejarat.webp`,`/img/dali/dalikert.webp`,`/img/dali/daligrill.webp`],
         amenities: ['Kád', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Légkondicionálás', 'Parkolás'] },
       { id: 'lila', name: 'Lila Apartman', color: '#7B4D8E', beds: '4 fő · 50m² · emeleti', floor: '2 hálószobás',
-        hero: `https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/lila/daliLIlaAgyjoo.png`,
-        images: [`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/lila/DaliLilaagy.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/lila/DaliLilaagykeppeljo.jpg`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/lila/daliLilaSingle.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/lila/daliLilanappalijoo.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/lila/dalililakonyha.PNG`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/lila/Clila.png`],
+        hero: `/img/dali/dalililaagyjoo.webp`,
+        images: [`/img/dali/dalililaagy.webp`,`/img/dali/dalililaagykeppeljo.webp`,`/img/dali/dalililasingle.webp`,`/img/dali/dalililanappalijoo.webp`,`/img/dali/dalililakonyha.webp`],
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
       { id: 'piros', name: 'Piros Stúdió', color: '#C0392B', beds: '2+1 fő · 30m² · földszinti · terasz', floor: 'Stúdió · zárható kertrészben',
-        hero: `https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/piros/DaliPirosJo.png`,
-        images: [`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/piros/DaliPirosagy.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/piros/DAliPirosebedlo.jpg`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/piros/DaliPirosbejarat.jpg`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/piros/DaliSutogeto.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/piros/daliKIshazJo.png`],
+        hero: `/img/dali/dalipirosjo.webp`,
+        images: [`/img/dali/dalipirosagy.webp`,`/img/dali/dalipirosebedlo.webp`,`/img/dali/dalipirosbejarat.webp`,`/img/dali/dalisutogeto.webp`,`/img/dali/dalikishazjo.webp`],
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV'] },
       { id: 'zold', name: 'Zöld Apartman', color: '#2E7D32', beds: '2 fő · 40m² · földszinti · terasz', floor: 'Stúdió · különálló konyhával',
-        hero: `https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/zold/dalizoldfotel.png`,
-        images: [`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/zold/daliZoldAgy.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/zold/dalizoldagyjo.PNG`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/zold/dalizoldkonyhajo.jpg`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/zold/dalizoldfurdo.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/zold/dalizoldrelax.png`,`https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/zold/DaliSutogeto.png`],
+        hero: `/img/dali/dalizoldfotel.webp`,
+        images: [`/img/dali/dalizoldagy.webp`,`/img/dali/dalizoldagyjo.webp`,`/img/dali/dalizoldkonyhajo.webp`,`/img/dali/dalizoldfurdo.webp`,`/img/dali/dalizoldrelax.webp`,`/img/dali/dalisutogeto-2.webp`],
         amenities: ['Kád', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV'] },
     ],
   },
@@ -172,7 +171,6 @@ const ChatWidget = () => {
   return null;
 };
 
-const labelStyle = { display: 'flex', flexDirection: 'column', gap: 6, fontFamily: 'var(--body)', fontSize: 13, color: '#555', fontWeight: 600 };
 const inputStyle = { padding: '12px 14px', border: '1px solid #ddd', borderRadius: 10, fontSize: 15, fontFamily: 'var(--body)', outline: 'none', background: '#fafbfc' };
 const btnPrimary = { padding: '12px 32px', background: 'linear-gradient(135deg, #1a5276, #2e86c1)', color: '#fff', border: 'none', borderRadius: 12, fontFamily: 'var(--heading)', fontSize: 15, fontWeight: 600, cursor: 'pointer' };
 
@@ -261,8 +259,8 @@ const ContactForm = ({ t }) => {
   );
 };
 
-const MIRO_BOOKING_URL = 'https://www.booking.com/hotel/hu/apartmanhazak-miro-haz.en-gb.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGeIAQGYATO4AQfIAQzYAQPoAQH4AQGIAgGoAgG4AuSgntAGwAIB0gIkY2FiOGVhNjQtYzY4OS00NzEzLTg5ZDctMjZiOWU0Nzg4MWFi2AIB4AIB&sid=0f56370cadfbe1f9607d70d5a02784e1';
-const DALI_BOOKING_URL = 'https://www.booking.com/hotel/hu/apartmanhazak-dali-haz-siofok.en-gb.html?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGeIAQGYATO4AQfIAQzYAQPoAQH4AQGIAgGoAgG4AuSgntAGwAIB0gIkY2FiOGVhNjQtYzY4OS00NzEzLTg5ZDctMjZiOWU0Nzg4MWFi2AIB4AIB&sid=0f56370cadfbe1f9607d70d5a02784e1';
+const MIRO_BOOKING_URL = 'https://www.booking.com/hotel/hu/apartmanhazak-miro-haz.hu.html';
+const DALI_BOOKING_URL = 'https://www.booking.com/hotel/hu/apartmanhazak-dali-haz-siofok.hu.html';
 
 const REVIEWS = {
   miro: [
@@ -430,7 +428,7 @@ const ALL_REVIEWS_META = {
   label: { hu: 'Rendkívüli', en: 'Exceptional', de: 'Außergewöhnlich', pl: 'Wyjątkowy', sk: 'Výnimočný' },
 };
 
-const ALL_REVIEWS = [...REVIEWS.miro, ...REVIEWS.dali];
+const ALL_REVIEWS = [...REVIEWS.miro, ...REVIEWS.dali].filter((r, i, all) => all.findIndex((x) => x.name === r.name && x.date === r.date) === i);
 
 const ReviewsSection = ({ t, lang }) => {
   const [page, setPage] = useState(0);
@@ -536,12 +534,22 @@ const ReviewsSection = ({ t, lang }) => {
   );
 };
 
+const SECTION_IDS = ['home', 'miro', 'dali', 'booking', 'area', 'galeria', 'contact'];
+const sectionFromHash = () => { const h = window.location.hash.replace('#', ''); return SECTION_IDS.includes(h) ? h : 'home'; };
+
 export default function App() {
-  const [lang, setLang] = useState('hu');
-  const [activeSection, setActiveSection] = useState('home');
+  const [lang, setLangState] = useState(() => { try { const l = localStorage.getItem('lang'); return T[l] ? l : 'hu'; } catch { return 'hu'; } });
+  const setLang = (l) => { setLangState(l); try { localStorage.setItem('lang', l); } catch { /* ignore */ } };
+  const [activeSection, setActiveSectionState] = useState(sectionFromHash);
+  const setActiveSection = (id) => {
+    if (id !== activeSection) window.history.pushState(null, '', id === 'home' ? window.location.pathname : `#${id}`);
+    setActiveSectionState(id);
+    window.scrollTo(0, 0);
+  };
+  useEffect(() => { const h = () => setActiveSectionState(sectionFromHash()); window.addEventListener('popstate', h); return () => window.removeEventListener('popstate', h); }, []);
+  useEffect(() => { document.documentElement.lang = lang; }, [lang]);
   const [galleryApt, setGalleryApt] = useState(null);
   const [galleryIdx, setGalleryIdx] = useState(null);
-  const [reviewTab, setReviewTab] = useState('miro');
   const [mobileMenu, setMobileMenu] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [infoBarHeight, setInfoBarHeight] = useState(33);
@@ -563,7 +571,7 @@ export default function App() {
     { id: 'booking', label: t.nav.booking }, { id: 'area', label: t.nav.area }, { id: 'galeria', label: t.nav.galeria }, { id: 'contact', label: t.nav.contact },
   ];
 
-  const DesktopLangSwitcher = () => (
+  const renderDesktopLangSwitcher = () => (
     <div style={{ position: 'relative' }}>
       <button onClick={() => setLangMenuOpen(!langMenuOpen)} style={{ background: 'rgba(255,255,255,.15)', border: '1px solid rgba(255,255,255,.3)', borderRadius: 8, padding: '5px 9px', cursor: 'pointer', fontSize: 20, lineHeight: 1 }}>{t.flag}</button>
       {langMenuOpen && (
@@ -576,7 +584,7 @@ export default function App() {
     </div>
   );
 
-  const MobileLangSwitcher = () => (
+  const renderMobileLangSwitcher = () => (
     <div style={{ position: 'relative' }}>
       <button onClick={() => setLangMenuOpen(!langMenuOpen)} style={{ background: 'rgba(255,255,255,.15)', border: '1px solid rgba(255,255,255,.3)', borderRadius: 8, padding: '5px 9px', cursor: 'pointer', fontSize: 22, lineHeight: 1 }}>{t.flag}</button>
       {langMenuOpen && (
@@ -620,7 +628,7 @@ export default function App() {
             <svg width="14" height="14" viewBox="0 0 24 24" fill="#4267B2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
             Apartmanhazak Miro &amp; Dali
           </a>
-          <a href="https://maps.google.com/?q=8600+Siófok,+Szent+László+utca+119" target="_blank" rel="noreferrer" style={{ color: '#adc8e0', textDecoration: 'none' }}>📍 8600 Siófok, Szent László u. 119, 150</a>
+          <a href="https://maps.google.com/?q=8600+Siófok,+Szent+László+utca+119" target="_blank" rel="noreferrer" style={{ color: '#adc8e0', textDecoration: 'none' }}>📍 8600 Siófok, Szent László u. 119 (Miro) · 150 (Dali)</a>
         </div>
       </div>
 
@@ -636,10 +644,10 @@ export default function App() {
                 <button key={s.id} onClick={() => { setActiveSection(s.id); setMobileMenu(false); }} style={{ background: activeSection === s.id ? 'rgba(255,255,255,.15)' : 'transparent', border: 'none', padding: '8px 14px', borderRadius: 10, fontFamily: 'var(--body)', fontSize: 14, fontWeight: activeSection === s.id ? 700 : 500, color: '#fff', cursor: 'pointer' }}>{s.label}</button>
               )
             )}
-            <DesktopLangSwitcher />
+            {renderDesktopLangSwitcher()}
           </div>
           <div className="mobile-controls">
-            <MobileLangSwitcher />
+            {renderMobileLangSwitcher()}
             <button onClick={() => setMobileMenu(!mobileMenu)} style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#fff' }}>
               <Icon name={mobileMenu ? 'close' : 'menu'} size={28} />
             </button>
@@ -661,7 +669,7 @@ export default function App() {
       {/* HERO */}
       {activeSection === 'home' && (
         <div style={{ position: 'relative', minHeight: '100vh', overflow: 'hidden' }}>
-          <div style={{ position: 'absolute', inset: 0, backgroundImage: `url(https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/balaton.png)`, backgroundSize: 'cover', backgroundPosition: 'center 40%' }} />
+          <div style={{ position: 'absolute', inset: 0, backgroundImage: `url(/img/egyeb/balaton.webp)`, backgroundSize: 'cover', backgroundPosition: 'center 40%' }} />
           <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(135deg, rgba(10,30,50,.75), rgba(20,60,100,.60))' }} />
           <div style={{ position: 'absolute', bottom: -2, left: 0, width: '200%', height: 80, overflow: 'hidden' }}>
             <svg viewBox="0 0 2400 80" style={{ width: '100%', height: '100%', animation: 'waveMove 12s linear infinite' }}><path d="M0,40 C150,80 350,0 600,40 C850,80 1050,0 1200,40 C1350,80 1550,0 1800,40 C2050,80 2250,0 2400,40 V80 H0 Z" fill="#f8f9fb" /></svg>
@@ -698,7 +706,7 @@ export default function App() {
         return (
           <div style={{ paddingTop: infoBarHeight }}>
             <div style={{ position: 'relative', height: 620, overflow: 'hidden' }}>
-              <img src={activeSection === 'miro' ? `https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/images-2026/miro-house/barna/mirokertjo.PNG` : `https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/dali-house/bezs/daliBezsNappali.PNG`} alt={house.name} loading="lazy" decoding="async" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 30%' }} />
+              <img src={activeSection === 'miro' ? `/img/miro/mirokertjo.webp` : `/img/dali/dalibezsnappali.webp`} alt={house.name} loading="lazy" decoding="async" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 30%' }} />
               <div style={{ position: 'absolute', inset: 0, background: 'rgba(0,0,0,0.6)' }} />
               <div style={{ position: 'absolute', bottom: 120, left: 40, color: '#fff', zIndex: 3 }}>
                 <h2 style={{ fontFamily: 'var(--heading)', fontSize: 48, fontWeight: 900 }}>{house.name}</h2>
@@ -751,7 +759,7 @@ export default function App() {
       {/* AREA */}
       {activeSection === 'area' && (
         <div style={{ paddingTop: infoBarHeight }}>
-          <div style={{ position: 'relative', height: 437, overflow: 'hidden', backgroundImage: `url(https://raw.githubusercontent.com/siofokapartmanhazak/siofokapartmanhazak.github.io/main/static/img/images-2026/siofok-strand.png)`, backgroundSize: 'cover', backgroundPosition: 'center 60%' }}>
+          <div style={{ position: 'relative', height: 437, overflow: 'hidden', backgroundImage: `url(/img/egyeb/siofok-strand.webp)`, backgroundSize: 'cover', backgroundPosition: 'center 60%' }}>
             <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(10,30,50,.7), rgba(10,30,50,.1))' }} />
             <div style={{ position: 'absolute', bottom: -2, left: 0, width: '200%', height: 80, overflow: 'hidden' }}>
               <svg viewBox="0 0 2400 80" style={{ width: '100%', height: '100%', animation: 'waveMove 12s linear infinite' }}><path d="M0,40 C150,80 350,0 600,40 C850,80 1050,0 1200,40 C1350,80 1550,0 1800,40 C2050,80 2250,0 2400,40 V80 H0 Z" fill="#f8f9fb" /></svg>
@@ -926,7 +934,7 @@ export default function App() {
 
       <footer style={{ background: '#0f1a26', color: '#fff8', padding: '32px 24px', textAlign: 'center', fontFamily: 'var(--body)', fontSize: 13 }}>
         <p>{t.footer}</p>
-        <p style={{ marginTop: 6, opacity: 0.5 }}>8600 Siófok, Szent László utca 119, 150</p>
+        <p style={{ marginTop: 6, opacity: 0.5 }}>8600 Siófok, Szent László utca 119 (Miro) · 150 (Dali)</p>
       </footer>
 
       <ChatWidget />

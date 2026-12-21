@@ -94,7 +94,7 @@ export const APARTMENTS = {
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
       { id: 'szurke', name: 'Szürke Apartman', color: '#7A8B8B', beds: '4 fő · 40m² · emeleti · erkély', floor: '2 hálószobás · nagy nappalival',
         hero: `/img/miro/miro-szurke-double-cp.webp`,
-        images: [`/img/miro/miro-szurke-double-cp2.webp`,`/img/miro/miro-szzurke-single4-cp.webp`,`/img/miro/miro-szurke-konyha-cp.webp`,`/img/miro/miro-szurke-furdocp.webp`,`/img/miro/miro-szurke-konyhablak-cp.webp`,`/img/miro/miro-szurke-fotel-cp.webp`,`/img/miro/miro-szurke-siraly-cp.webp`,`/img/miro/miro-szruke-beach.webp`,`/img/miro/miro-szurke-reggeli.webp`],
+        images: [`/img/miro/miro-szurke-double-cp2.webp`,`/img/miro/miro-szzurke-single4-cp.webp`,`/img/miro/miro-szurke-konyha-cp.webp`,`/img/miro/miro-szurke-furdocp.webp`,`/img/miro/miro-szurke-konyhablak-cp.webp`,`/img/miro/miro-szurke-fotel-cp.webp`,`/img/miro/miro-szurke-siraly-cp.webp`,`/img/miro/miro-szruke-beach.webp`,`/img/miro/miro-szurke-reggeli.webp`,`/img/miro/miro-szurke-alaprajz.webp`],
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
       { id: 'kek', name: 'Kék Apartman', color: '#3B6B9E', beds: '4 fő · 40m² · emeleti · erkély', floor: '2 hálószobás · különálló konyhával',
         hero: `/img/miro/miro-kek-nappali-cp.webp`,

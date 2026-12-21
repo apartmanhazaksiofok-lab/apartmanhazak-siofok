@@ -117,7 +117,7 @@ export const APARTMENTS = {
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
       { id: 'piros', name: 'Piros Stúdió', color: '#C0392B', beds: '2+1 fő · 30m² · földszinti · terasz', floor: 'Stúdió · zárható kertrészben', notice: { hu: '🚗 Parkolás az utcán, illetve a környező utcákban, ingyenesen (az udvarban nem tudunk parkolót biztosítani).', en: '🚗 Free parking on the street and in the surrounding streets (we cannot provide parking in the yard).', de: '🚗 Kostenloses Parken auf der Straße und in den umliegenden Straßen (im Hof können wir keinen Parkplatz anbieten).', pl: '🚗 Bezpłatne parkowanie na ulicy i w okolicznych ulicach (na podwórku nie możemy zapewnić miejsca parkingowego).', sk: '🚗 Bezplatné parkovanie na ulici a v okolitých uliciach (vo dvore nevieme zabezpečiť parkovanie).' },
         hero: `/img/dali/dalipirosjo.webp`,
-        images: [`/img/dali/dalipirosagy.webp`,`/img/dali/dalipirosebedlo.webp`,`/img/dali/dalipirosbejarat.webp`,`/img/dali/dalisutogeto.webp`,`/img/dali/dalikishazjo.webp`],
+        images: [`/img/dali/dalipirosagy.webp`,`/img/dali/dalipirosebedlo.webp`,`/img/dali/dalipirosbejarat.webp`,`/img/dali/dalisutogeto.webp`,`/img/dali/dalikishazjo.webp`,`/img/dali/dalipirosalaprajz.webp`],
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
       { id: 'zold', name: 'Zöld Apartman', color: '#2E7D32', beds: '2 fő · 40m² · földszinti · terasz', floor: 'Stúdió · különálló konyhával',
         hero: `/img/dali/dalizoldfotel.webp`,

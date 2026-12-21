@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
+import { FaqSection, EquipmentModal, EQUIPMENT } from './faq.jsx';
 
 
 
@@ -6,7 +7,7 @@ import { useState, useEffect, useRef } from 'react';
 const T = {
   hu: {
     flag: '🇭🇺',
-    nav: { home: 'Főoldal', miro: 'Miro Ház', dali: 'Dali Ház', booking: 'Foglalás', area: 'Környék & Programok', galeria: 'Galéria', contact: 'Kapcsolat' },
+    nav: { home: 'Főoldal', miro: 'Miro Ház', dali: 'Dali Ház', booking: 'Foglalás', area: 'Környék & Programok', galeria: 'Galéria', faq: 'GY.I.K.', contact: 'Kapcsolat' },
     hero: { title: 'Családi, baráti vakáció', sub: 'gyönyörű környezetben', desc: 'Két művészi apartmanház az Aranyparton, Siófokon.\nMindössze pár lépésre a Balatontól. 🌊', miro: 'Miro Ház', dali: 'Dali Ház', fromStrand150: '🌊 150m a strandtól', fromStrand200: '🌊 200m a strandtól' },
     features: { wifi: 'Ingyenes WiFi', pet: 'Kisállatbarát', ac: 'Klíma', baby: 'Bababarát', parking: 'Ingyenes parkolás', grill: 'Kerti grill', playground: 'Játszótér' },
     house: { apartments: 'Apartmanjaink', gallery: 'Galéria', book: 'Foglalás →', from: '-tól' },
@@ -20,7 +21,7 @@ const T = {
   },
   en: {
     flag: '🇬🇧',
-    nav: { home: 'Home', miro: 'Miro House', dali: 'Dali House', booking: 'Booking', area: 'Neighbourhood', galeria: 'Gallery', contact: 'Contact' },
+    nav: { home: 'Home', miro: 'Miro House', dali: 'Dali House', booking: 'Booking', area: 'Neighbourhood', galeria: 'Gallery', faq: 'FAQ', contact: 'Contact' },
     hero: { title: 'Family & Friends Vacation', sub: 'in a beautiful setting', desc: 'Two artistic apartment houses on the Golden Shore, Siófok.\nJust a few steps from Lake Balaton. 🌊', miro: 'Miro House', dali: 'Dali House', fromStrand150: '🌊 150m from the beach', fromStrand200: '🌊 200m from the beach' },
     features: { wifi: 'Free WiFi', pet: 'Pet friendly', ac: 'Air conditioning', baby: 'Baby friendly', parking: 'Free parking', grill: 'Garden BBQ', playground: 'Playground' },
     house: { apartments: 'Our Apartments', gallery: 'Gallery', book: 'Book now →', from: 'from' },
@@ -34,7 +35,7 @@ const T = {
   },
   de: {
     flag: '🇩🇪',
-    nav: { home: 'Startseite', miro: 'Miro Haus', dali: 'Dali Haus', booking: 'Buchung', area: 'Umgebung', galeria: 'Galerie', contact: 'Kontakt' },
+    nav: { home: 'Startseite', miro: 'Miro Haus', dali: 'Dali Haus', booking: 'Buchung', area: 'Umgebung', galeria: 'Galerie', faq: 'FAQ', contact: 'Kontakt' },
     hero: { title: 'Familien- & Freundesurlaub', sub: 'in wunderschöner Umgebung', desc: 'Zwei künstlerische Apartmenthäuser am Goldenen Ufer, Siófok.\nNur wenige Schritte vom Balaton. 🌊', miro: 'Miro Haus', dali: 'Dali Haus', fromStrand150: '🌊 150m vom Strand', fromStrand200: '🌊 200m vom Strand' },
     features: { wifi: 'Kostenloses WLAN', pet: 'Haustierfreundlich', ac: 'Klimaanlage', baby: 'Babyfreundlich', parking: 'Kostenloser Parkplatz', grill: 'Garten-Grill', playground: 'Spielplatz' },
     house: { apartments: 'Unsere Apartments', gallery: 'Galerie', book: 'Buchen →', from: 'ab' },
@@ -48,7 +49,7 @@ const T = {
   },
   pl: {
     flag: '🇵🇱',
-    nav: { home: 'Strona główna', miro: 'Dom Miro', dali: 'Dom Dali', booking: 'Rezerwacja', area: 'Okolica', galeria: 'Galeria', contact: 'Kontakt' },
+    nav: { home: 'Strona główna', miro: 'Dom Miro', dali: 'Dom Dali', booking: 'Rezerwacja', area: 'Okolica', galeria: 'Galeria', faq: 'FAQ', contact: 'Kontakt' },
     hero: { title: 'Wakacje z rodziną i przyjaciółmi', sub: 'w pięknym otoczeniu', desc: 'Dwa artystyczne apartamentowce na Złotym Brzegu, Siófok.\nZaledwie kilka kroków od Balatonu. 🌊', miro: 'Dom Miro', dali: 'Dom Dali', fromStrand150: '🌊 150m od plaży', fromStrand200: '🌊 200m od plaży' },
     features: { wifi: 'Bezpłatne WiFi', pet: 'Zwierzęta mile widziane', ac: 'Klimatyzacja', baby: 'Przyjazny dla dzieci', parking: 'Bezpłatny parking', grill: 'Grill ogrodowy', playground: 'Plac zabaw' },
     house: { apartments: 'Nasze apartamenty', gallery: 'Galeria', book: 'Zarezerwuj →', from: 'od' },
@@ -62,7 +63,7 @@ const T = {
   },
   sk: {
     flag: '🇸🇰',
-    nav: { home: 'Domov', miro: 'Dom Miro', dali: 'Dom Dali', booking: 'Rezervácia', area: 'Okolie', galeria: 'Galéria', contact: 'Kontakt' },
+    nav: { home: 'Domov', miro: 'Dom Miro', dali: 'Dom Dali', booking: 'Rezervácia', area: 'Okolie', galeria: 'Galéria', faq: 'FAQ', contact: 'Kontakt' },
     hero: { title: 'Rodinná & priateľská dovolenka', sub: 'v krásnom prostredí', desc: 'Dva umelecké apartmánové domy na Zlatom brehu, Siófok.\nLen pár krokov od Balatonu. 🌊', miro: 'Dom Miro', dali: 'Dom Dali', fromStrand150: '🌊 150m od pláže', fromStrand200: '🌊 200m od pláže' },
     features: { wifi: 'Bezplatné WiFi', pet: 'Domáce zvieratá vítané', ac: 'Klimatizácia', baby: 'Priateľský k deťom', parking: 'Bezplatné parkovanie', grill: 'Záhradný gril', playground: 'Ihrisko' },
     house: { apartments: 'Naše apartmány', gallery: 'Galéria', book: 'Rezervovať →', from: 'od' },
@@ -113,7 +114,7 @@ const APARTMENTS = {
         hero: `/img/dali/dalililaagyjoo.webp`,
         images: [`/img/dali/dalililaagy.webp`,`/img/dali/dalililaagykeppeljo.webp`,`/img/dali/dalililasingle.webp`,`/img/dali/dalililanappalijoo.webp`,`/img/dali/dalililakonyha.webp`],
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
-      { id: 'piros', name: 'Piros Stúdió', color: '#C0392B', beds: '2+1 fő · 30m² · földszinti · terasz', floor: 'Stúdió · zárható kertrészben',
+      { id: 'piros', name: 'Piros Stúdió', color: '#C0392B', beds: '2+1 fő · 30m² · földszinti · terasz', floor: 'Stúdió · zárható kertrészben', notice: { hu: '🚫 Ehhez az apartmanhoz nem tudunk parkolóhelyet biztosítani.', en: '🚫 No parking space can be provided for this apartment.', de: '🚫 Für dieses Apartment kann kein Parkplatz angeboten werden.', pl: '🚫 Dla tego apartamentu nie zapewniamy miejsca parkingowego.', sk: '🚫 Pre tento apartmán nevieme zabezpečiť parkovanie.' },
         hero: `/img/dali/dalipirosjo.webp`,
         images: [`/img/dali/dalipirosagy.webp`,`/img/dali/dalipirosebedlo.webp`,`/img/dali/dalipirosbejarat.webp`,`/img/dali/dalisutogeto.webp`,`/img/dali/dalikishazjo.webp`],
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV'] },
@@ -196,7 +197,7 @@ const BookingPanel = () => {
   );
 };
 
-const ApartmentCard = ({ apt, onGallery, t, onBook }) => {
+const ApartmentCard = ({ apt, onGallery, t, lang, onBook }) => {
   const [hovered, setHovered] = useState(false);
   return (
     <div onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)} style={{ borderRadius: 20, overflow: 'hidden', background: '#fff', boxShadow: hovered ? '0 16px 48px rgba(0,0,0,.12)' : '0 4px 20px rgba(0,0,0,.06)', transition: 'all .35s', transform: hovered ? 'translateY(-4px)' : 'none', border: `3px solid ${apt.color}22` }}>
@@ -207,6 +208,7 @@ const ApartmentCard = ({ apt, onGallery, t, onBook }) => {
       <div style={{ padding: '14px 18px' }}>
         <h4 style={{ fontFamily: 'var(--heading)', fontSize: 18, color: '#1a2a3a', margin: '0 0 4px' }}>{apt.name}</h4>
         <p style={{ fontFamily: 'var(--body)', fontSize: 12, color: '#777', margin: '0 0 10px' }}>{apt.beds}</p>
+        {apt.notice && <p style={{ fontFamily: 'var(--body)', fontSize: 12, color: '#C0392B', fontWeight: 700, background: '#fdecea', borderRadius: 8, padding: '6px 10px', margin: '0 0 10px' }}>{apt.notice[lang] || apt.notice.hu}</p>}
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 5, marginBottom: 12 }}>
           {apt.amenities.map((a) => (<span key={a} style={{ fontSize: 10, fontFamily: 'var(--body)', padding: '3px 8px', borderRadius: 8, background: `${apt.color}12`, color: apt.color, fontWeight: 600 }}>{a}</span>))}
         </div>
@@ -534,7 +536,7 @@ const ReviewsSection = ({ t, lang }) => {
   );
 };
 
-const SECTION_IDS = ['home', 'miro', 'dali', 'booking', 'area', 'galeria', 'contact'];
+const SECTION_IDS = ['home', 'miro', 'dali', 'booking', 'area', 'galeria', 'faq', 'contact'];
 const sectionFromHash = () => { const h = window.location.hash.replace('#', ''); return SECTION_IDS.includes(h) ? h : 'home'; };
 
 export default function App() {
@@ -551,6 +553,7 @@ export default function App() {
   const [galleryApt, setGalleryApt] = useState(null);
   const [galleryIdx, setGalleryIdx] = useState(null);
   const [mobileMenu, setMobileMenu] = useState(false);
+  const [equipmentOpen, setEquipmentOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [infoBarHeight, setInfoBarHeight] = useState(33);
   const [langMenuOpen, setLangMenuOpen] = useState(false);
@@ -568,7 +571,7 @@ export default function App() {
 
   const sections = [
     { id: 'home', label: t.nav.home }, { id: 'miro', label: t.nav.miro }, { id: 'dali', label: t.nav.dali },
-    { id: 'booking', label: t.nav.booking }, { id: 'area', label: t.nav.area }, { id: 'galeria', label: t.nav.galeria }, { id: 'contact', label: t.nav.contact },
+    { id: 'booking', label: t.nav.booking }, { id: 'area', label: t.nav.area }, { id: 'galeria', label: t.nav.galeria }, { id: 'faq', label: t.nav.faq }, { id: 'contact', label: t.nav.contact },
   ];
 
   const renderDesktopLangSwitcher = () => (
@@ -723,7 +726,10 @@ export default function App() {
             <div className="section-pad" style={{ maxWidth: 900, margin: '0 auto', padding: '48px 24px' }}>
               <h3 style={{ fontFamily: 'var(--heading)', fontSize: 28, color: '#1a2a3a', textAlign: 'center', marginBottom: 36 }}>{t.house.apartments}</h3>
               <div className="house-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 420px))', gap: 24, justifyContent: 'center' }}>
-                {house.apartments.map((apt) => (<ApartmentCard key={apt.id} apt={apt} onGallery={openGallery} t={t} onBook={() => setActiveSection('booking')} />))}
+                {house.apartments.map((apt) => (<ApartmentCard key={apt.id} apt={apt} onGallery={openGallery} t={t} lang={lang} onBook={() => setActiveSection('booking')} />))}
+              </div>
+              <div style={{ textAlign: 'center', marginTop: 32 }}>
+                <button onClick={() => setEquipmentOpen(true)} style={{ padding: '12px 28px', background: '#fff', border: '2px solid #1a5276', color: '#1a5276', borderRadius: 12, fontFamily: 'var(--body)', fontSize: 15, fontWeight: 600, cursor: 'pointer' }}>📋 {(EQUIPMENT[lang] || EQUIPMENT.hu).title}</button>
               </div>
             </div>
           </div>
@@ -841,6 +847,14 @@ export default function App() {
           </div>
         );
       })()}
+
+      {/* GY.I.K. */}
+      {activeSection === 'faq' && (
+        <div style={{ paddingTop: infoBarHeight + 60 }}>
+          <FaqSection lang={lang} t={t} onEquipment={() => setEquipmentOpen(true)} />
+        </div>
+      )}
+      {equipmentOpen && <EquipmentModal lang={lang} onClose={() => setEquipmentOpen(false)} />}
 
       {/* CONTACT */}
       {activeSection === 'contact' && (

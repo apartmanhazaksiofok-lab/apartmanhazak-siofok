@@ -86,7 +86,7 @@ const APARTMENTS = {
       { id: 'sarga', name: 'Sárga Apartman', color: '#E8B930', beds: '4 fő · 40m² · földszinti · terasz', floor: '2 hálószobás · kilátással a játszótérre', imgPos: 'center 20%',
         hero: `/img/miro/sargadouble.webp`,
         images: [`/img/miro/miro-sarga-ebedlo-cp.webp`,`/img/miro/miro-sarga-single-cp.webp`,`/img/miro/miro-sarga-konyha-cp.webp`,`/img/miro/miro-sarga-halak-cp.webp`,`/img/miro/miro-sarga-tv-cp.webp`,`/img/miro/sargafurdo.webp`],
-        amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
+        amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma', 'Mosógép'] },
       { id: 'barna', name: 'Barna Apartman', color: '#8B6914', beds: '4 fő · 40m² · földszinti · terasz', floor: '2 hálószobás · hűvös terasz',
         hero: `/img/miro/miro-barna-asztal-cp.webp`,
         images: [`/img/miro/miro-barna-etkezo.webp`,`/img/miro/miro-barna-furdo-cp-2.webp`,`/img/miro/miro-barna-konyha.webp`,`/img/miro/miroablak.webp`,`/img/miro/jatszoter.webp`,`/img/miro/mirokertjo.webp`,`/img/miro/miroparkolo.webp`,`/img/miro/miroterasz.webp`,`/img/miro/miro-barna-furdo-cp.webp`,`/img/miro/miro-barna-singlecp.webp`,`/img/miro/miro-barna-doublecp.webp`],
@@ -121,7 +121,7 @@ const APARTMENTS = {
       { id: 'zold', name: 'Zöld Apartman', color: '#2E7D32', beds: '2 fő · 40m² · földszinti · terasz', floor: 'Stúdió · különálló konyhával',
         hero: `/img/dali/dalizoldfotel.webp`,
         images: [`/img/dali/dalizoldagy.webp`,`/img/dali/dalizoldagyjo.webp`,`/img/dali/dalizoldkonyhajo.webp`,`/img/dali/dalizoldfurdo.webp`,`/img/dali/dalizoldrelax.webp`,`/img/dali/dalisutogeto-2.webp`],
-        amenities: ['Kád', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
+        amenities: ['Kád', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma', 'Mosógép'] },
     ],
   },
 };

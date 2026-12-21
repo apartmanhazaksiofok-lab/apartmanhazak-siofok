@@ -89,6 +89,7 @@ export const FAQ_TEXT = {
 // b = a T[lang].booking szövegei, így a feltételek egy helyen változnak
 export const faqItems = (lang, b) => ({
   hu: [
+    { q: 'Van recepció?', a: 'Nincs. Önálló apartmanházak vagyunk, 0–24 órás recepció nincs, és mi sem lakunk a házban. Érkezéskor és távozáskor személyesen találkozunk, közben telefonon (+36 70 540 1107) érhető el minket.' },
     { q: 'Hogyan tudok foglalni?', a: 'A Foglalás oldalon online, telefonon (+36 70 540 1107) vagy e-mailben (apartmanhazaksiofok@gmail.com). Booking.com-on, Airbnb-n és Szállás.hu-n is megtalál minket. Közvetlen foglalásnál a foglalás az 50% előleg beérkezésével válik véglegessé.' },
     { q: 'Mik a lemondási feltételek?', a: `${b.cancelDesc}. A határidők az érkezés napjától számítanak.` },
     { q: 'Hogyan lehet fizetni?', a: 'Átutalással vagy készpénzzel, forintban vagy euróban. Bankkártya-terminálunk nincs. Euróban történő készpénzes fizetésnél a visszajárót forintban tudjuk adni.' },
@@ -99,6 +100,7 @@ export const faqItems = (lang, b) => ({
     { q: 'Hol lehet parkolni?', a: 'Miro Ház: apartmanonként egy autó parkolhat a kertben. További autók a ház előtti ingyenes parkolókban állhatnak meg, ha van szabad hely.\nDali Ház: érkezési sorrendben lehet parkolni: egy nagy autó a kerítés mellett az utcán, két közepes autó a kertben, egy kis autó a kertben. Ha egy apartman több autóval érkezik, a környező utcákban lehet megállni (ingyenes, kivéve ahol tábla tiltja).\nA Piros Stúdióhoz nem tudunk parkolóhelyet biztosítani.' },
     { q: 'Hozhatok kisállatot?', a: 'Igen, közepes termetű kutyát vagy macskát (max. 15 kg), apartmanonként egyet, előzetes bejelentéssel. Felár: 1 500 Ft/nap. A kertben a kutyát pórázon kell tartani, a dolgát a kerten kívül végezze el. A közeli strandra ott lehet vinni, ahol tábla engedélyezi.' },
     { q: 'Mi van az apartmanban?', a: 'Felszerelt konyha (elektromos főzőlap, mikró, hűtő, vízforraló, kotyogós kávéfőző, edények, étkészlet), ágynemű, törölköző, tisztítószerek, okos TV és ingyenes WiFi.', equipment: true },
+    { q: 'Van mosógép?', a: 'Mosógép a Zöld és a Sárga apartmanban van. Ha legalább két hetet tölt nálunk, felárért mosást is vállalunk.' },
     { q: 'Van TV és internet?', a: 'Igen, minden apartmanban okos TV van, amelyre saját streaming fiók (pl. Netflix) is csatlakoztatható, és ingyenes WiFi.' },
     { q: 'Van ágynemű és törölköző?', a: 'Igen, a létszámnak megfelelően ágyneműt, párnát, törölközőt és kéztörlőt biztosítunk. Egy hétnél hosszabb tartózkodásnál kérésre hetente cseréljük.' },
     { q: 'Van légkondicionáló?', a: 'Igen, minden apartmanban van hűtő-fűtő légkondicionáló és WiFi.' },
@@ -108,6 +110,7 @@ export const faqItems = (lang, b) => ({
     { q: 'Van grill és játszótér?', a: 'Igen, mindkét házban van közös kerti grill, a Miro Házban játszótér, mindkettőben homokozó. Kérjük, használat után a grillt tisztán hagyják.' },
   ],
   en: [
+    { q: 'Is there a reception?', a: 'No. We are independent apartment houses with no 24-hour reception, and we do not live in the house. We meet you in person on arrival and departure, and you can reach us by phone (+36 70 540 1107) during your stay.' },
     { q: 'How can I book?', a: 'Online on our Booking page, by phone (+36 70 540 1107) or by e-mail (apartmanhazaksiofok@gmail.com). You can also find us on Booking.com, Airbnb and Szallas.hu. For direct bookings the reservation is confirmed once the 50% deposit arrives.' },
     { q: 'What is the cancellation policy?', a: `${b.cancelDesc}. Deadlines are counted from the day of arrival.` },
     { q: 'How can I pay?', a: 'By bank transfer or in cash, in HUF or EUR. We have no card terminal. If you pay cash in euros, we can only give change in forints.' },
@@ -118,6 +121,7 @@ export const faqItems = (lang, b) => ({
     { q: 'Where can I park?', a: 'Miro House: one car per apartment in the garden. Further cars can use the free parking spaces in front of the house, if available.\nDali House: first come, first served: one large car by the fence on the street, two medium cars and one small car in the garden. Apartments arriving with more cars can park in the surrounding streets (free, except where signs prohibit).\nWe cannot provide parking for the Red Studio (Piros).' },
     { q: 'Can I bring a pet?', a: 'Yes, one medium-sized dog or cat (max. 15 kg) per apartment, announced in advance. Surcharge: 1,500 HUF/day. Dogs must be kept on a leash in the garden and do their business outside the garden. They may go to the nearby beach where signs allow.' },
     { q: 'What is in the apartment?', a: 'Equipped kitchen (electric hob, microwave, fridge, kettle, moka pot, cookware, dinner set), bedding, towels, cleaning supplies, smart TV and free WiFi.', equipment: true },
+    { q: 'Is there a washing machine?', a: 'The Green and Yellow apartments have a washing machine. For stays of at least two weeks we can do laundry for an extra charge.' },
     { q: 'Is there TV and internet?', a: 'Yes, every apartment has a smart TV where you can log in to your own streaming account (e.g. Netflix), and free WiFi.' },
     { q: 'Are bed linen and towels provided?', a: 'Yes, bedding, pillows, towels and hand towels are provided for every guest. For stays longer than a week we change them weekly on request.' },
     { q: 'Is there air conditioning?', a: 'Yes, every apartment has air conditioning (cooling and heating) and WiFi.' },
@@ -127,6 +131,7 @@ export const faqItems = (lang, b) => ({
     { q: 'Is there a barbecue and playground?', a: 'Yes, both houses have a shared garden barbecue, Miro House has a playground and both have a sandpit. Please leave the barbecue clean after use.' },
   ],
   de: [
+    { q: 'Gibt es eine Rezeption?', a: 'Nein. Wir sind eigenständige Apartmenthäuser ohne 24-Stunden-Rezeption und wohnen nicht im Haus. Bei An- und Abreise treffen wir Sie persönlich, während des Aufenthalts sind wir telefonisch erreichbar (+36 70 540 1107).' },
     { q: 'Wie kann ich buchen?', a: 'Online auf unserer Buchungsseite, telefonisch (+36 70 540 1107) oder per E-Mail (apartmanhazaksiofok@gmail.com). Sie finden uns auch auf Booking.com, Airbnb und Szallas.hu. Bei Direktbuchung ist die Reservierung mit Eingang der Anzahlung von 50 % bestätigt.' },
     { q: 'Wie sind die Stornobedingungen?', a: `${b.cancelDesc}. Die Fristen zählen ab dem Anreisetag.` },
     { q: 'Wie kann ich bezahlen?', a: 'Per Überweisung oder bar, in HUF oder EUR. Ein Kartenterminal haben wir nicht. Bei Barzahlung in Euro können wir das Wechselgeld nur in Forint geben.' },
@@ -137,6 +142,7 @@ export const faqItems = (lang, b) => ({
     { q: 'Wo kann ich parken?', a: 'Miro Haus: ein Auto pro Apartment im Garten. Weitere Autos auf den kostenlosen Parkplätzen vor dem Haus, falls frei.\nDali Haus: nach Ankunftsreihenfolge – ein großes Auto am Zaun auf der Straße, zwei mittlere und ein kleines Auto im Garten. Weitere Autos können in den umliegenden Straßen parken (kostenlos, außer wo Schilder es verbieten).\nFür das Rote Studio (Piros) können wir keinen Parkplatz anbieten.' },
     { q: 'Darf ich ein Haustier mitbringen?', a: 'Ja, einen mittelgroßen Hund oder eine Katze (max. 15 kg) pro Apartment, nach vorheriger Anmeldung. Aufpreis: 1.500 HUF/Tag. Im Garten muss der Hund an der Leine bleiben und sein Geschäft außerhalb des Gartens erledigen. An den nahen Strand darf er, wo Schilder es erlauben.' },
     { q: 'Was gibt es im Apartment?', a: 'Ausgestattete Küche (Kochfeld, Mikrowelle, Kühlschrank, Wasserkocher, Espressokocher, Töpfe, Geschirr), Bettwäsche, Handtücher, Reinigungsmittel, Smart-TV und kostenloses WLAN.', equipment: true },
+    { q: 'Gibt es eine Waschmaschine?', a: 'Das Grüne und das Gelbe Apartment haben eine Waschmaschine. Bei Aufenthalten ab zwei Wochen übernehmen wir gegen Aufpreis die Wäsche.' },
     { q: 'Gibt es TV und Internet?', a: 'Ja, jedes Apartment hat einen Smart-TV, auf dem Sie Ihr eigenes Streaming-Konto (z. B. Netflix) nutzen können, und kostenloses WLAN.' },
     { q: 'Sind Bettwäsche und Handtücher inklusive?', a: 'Ja, für jeden Gast. Bei Aufenthalten über eine Woche wechseln wir auf Wunsch wöchentlich.' },
     { q: 'Gibt es eine Klimaanlage?', a: 'Ja, jedes Apartment hat eine Klimaanlage (Kühlen und Heizen) und WLAN.' },
@@ -146,6 +152,7 @@ export const faqItems = (lang, b) => ({
     { q: 'Gibt es Grill und Spielplatz?', a: 'Ja, beide Häuser haben einen gemeinsamen Gartengrill, das Miro Haus einen Spielplatz, beide einen Sandkasten. Bitte den Grill nach Gebrauch sauber hinterlassen.' },
   ],
   pl: [
+    { q: 'Czy jest recepcja?', a: 'Nie. Jesteśmy samodzielnymi domami apartamentowymi, bez całodobowej recepcji, i nie mieszkamy w domu. Spotykamy się osobiście przy przyjeździe i wyjeździe, a w trakcie pobytu jesteśmy dostępni telefonicznie (+36 70 540 1107).' },
     { q: 'Jak mogę zarezerwować?', a: 'Online na stronie Rezerwacja, telefonicznie (+36 70 540 1107) lub e-mailem (apartmanhazaksiofok@gmail.com). Jesteśmy też na Booking.com, Airbnb i Szallas.hu. Przy rezerwacji bezpośredniej rezerwacja jest potwierdzona po wpłacie zaliczki 50%.' },
     { q: 'Jakie są warunki anulowania?', a: `${b.cancelDesc}. Terminy liczone są od dnia przyjazdu.` },
     { q: 'Jak można zapłacić?', a: 'Przelewem lub gotówką, w HUF lub EUR. Nie mamy terminala płatniczego. Przy płatności gotówką w euro resztę wydajemy w forintach.' },
@@ -156,6 +163,7 @@ export const faqItems = (lang, b) => ({
     { q: 'Gdzie można parkować?', a: 'Dom Miro: jeden samochód na apartament w ogrodzie. Kolejne auta na bezpłatnych miejscach przed domem, jeśli są wolne.\nDom Dali: według kolejności przyjazdu – jeden duży samochód przy ogrodzeniu na ulicy, dwa średnie i jeden mały w ogrodzie. Przy większej liczbie aut można parkować na okolicznych ulicach (bezpłatnie, poza miejscami ze znakiem zakazu).\nDla Czerwonego Studia (Piros) nie możemy zapewnić parkingu.' },
     { q: 'Czy mogę przyjechać ze zwierzęciem?', a: 'Tak, z jednym średnim psem lub kotem (maks. 15 kg) na apartament, po wcześniejszym zgłoszeniu. Dopłata: 1500 HUF/dzień. W ogrodzie pies musi być na smyczy, a potrzeby załatwia poza ogrodem. Na pobliską plażę można go zabrać tam, gdzie pozwalają znaki.' },
     { q: 'Co jest w apartamencie?', a: 'Wyposażona kuchnia (płyta elektryczna, mikrofalówka, lodówka, czajnik, kawiarka, garnki, zastawa), pościel, ręczniki, środki czystości, smart TV i bezpłatne WiFi.', equipment: true },
+    { q: 'Czy jest pralka?', a: 'Pralka jest w apartamencie Zielonym i Żółtym. Przy pobytach od dwóch tygodni możemy wyprać rzeczy za dopłatą.' },
     { q: 'Czy jest TV i internet?', a: 'Tak, w każdym apartamencie jest smart TV, na którym można zalogować się do własnego konta streamingowego (np. Netflix), oraz bezpłatne WiFi.' },
     { q: 'Czy pościel i ręczniki są zapewnione?', a: 'Tak, dla każdego gościa. Przy pobytach dłuższych niż tydzień wymieniamy je co tydzień na życzenie.' },
     { q: 'Czy jest klimatyzacja?', a: 'Tak, w każdym apartamencie jest klimatyzacja (chłodzenie i ogrzewanie) oraz WiFi.' },
@@ -165,6 +173,7 @@ export const faqItems = (lang, b) => ({
     { q: 'Czy jest grill i plac zabaw?', a: 'Tak, w obu domach jest wspólny grill ogrodowy, w Domu Miro plac zabaw, w obu piaskownica. Prosimy zostawić grill czysty po użyciu.' },
   ],
   sk: [
+    { q: 'Je tam recepcia?', a: 'Nie. Sme samostatné apartmánové domy bez 24-hodinovej recepcie a v dome nebývame. Pri príchode a odchode sa stretneme osobne, počas pobytu sme k dispozícii telefonicky (+36 70 540 1107).' },
     { q: 'Ako môžem rezervovať?', a: 'Online na stránke Rezervácia, telefonicky (+36 70 540 1107) alebo e-mailom (apartmanhazaksiofok@gmail.com). Nájdete nás aj na Booking.com, Airbnb a Szallas.hu. Pri priamej rezervácii je rezervácia potvrdená po prijatí 50 % zálohy.' },
     { q: 'Aké sú storno podmienky?', a: `${b.cancelDesc}. Lehoty sa počítajú odo dňa príchodu.` },
     { q: 'Ako sa dá platiť?', a: 'Bankovým prevodom alebo v hotovosti, v HUF alebo EUR. Platobný terminál nemáme. Pri platbe v hotovosti v eurách vydávame len vo forintoch.' },
@@ -175,6 +184,7 @@ export const faqItems = (lang, b) => ({
     { q: 'Kde sa dá parkovať?', a: 'Dom Miro: jedno auto na apartmán v záhrade. Ďalšie autá na bezplatných miestach pred domom, ak sú voľné.\nDom Dali: podľa poradia príchodu – jedno veľké auto pri plote na ulici, dve stredné a jedno malé auto v záhrade. Pri viacerých autách sa dá parkovať v okolitých uliciach (zadarmo, okrem miest so zákazovou značkou).\nPre Červené štúdio (Piros) parkovanie zabezpečiť nevieme.' },
     { q: 'Môžem prísť so zvieraťom?', a: 'Áno, s jedným stredne veľkým psom alebo mačkou (max. 15 kg) na apartmán, po predchádzajúcom nahlásení. Príplatok: 1 500 HUF/deň. V záhrade musí byť pes na vôdzke a potrebu vykonáva mimo záhrady. Na blízku pláž môže tam, kde to značka povoľuje.' },
     { q: 'Čo je v apartmáne?', a: 'Vybavená kuchyňa (elektrická varná doska, mikrovlnka, chladnička, kanvica, moka kávovar, riad), posteľná bielizeň, uteráky, čistiace prostriedky, smart TV a bezplatné WiFi.', equipment: true },
+    { q: 'Je tam práčka?', a: 'Práčka je v Zelenom a Žltom apartmáne. Pri pobyte od dvoch týždňov vieme za príplatok zabezpečiť pranie.' },
     { q: 'Je k dispozícii TV a internet?', a: 'Áno, v každom apartmáne je smart TV, kde sa môžete prihlásiť do vlastného streamingového účtu (napr. Netflix), a bezplatné WiFi.' },
     { q: 'Je posteľná bielizeň a uteráky?', a: 'Áno, pre každého hosťa. Pri pobyte dlhšom ako týždeň ich na požiadanie týždenne vymeníme.' },
     { q: 'Je tam klimatizácia?', a: 'Áno, každý apartmán má klimatizáciu (chladenie aj kúrenie) a WiFi.' },

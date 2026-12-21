@@ -84,7 +84,7 @@ const APARTMENTS = {
     exterior: `/img/miro/miro-kulso.webp`, priceFrom: '35 000 Ft/éj',
     features: ['Zárt parkolás', 'WiFi', 'Kerti grillezés', 'Homokozó', 'Légkondicionálás'],
     apartments: [
-      { id: 'sarga', name: 'Sárga Apartman', color: '#E8B930', beds: '4 fő · 40m² · földszinti · terasz', floor: '2 hálószobás · kilátással a játszótérre', imgPos: 'center 20%',
+      { id: 'sarga', name: 'Sárga Apartman', color: '#E8B930', beds: '4 fő · 40m² · földszinti · terasz', floor: '2 hálószobás · kilátással a játszótérre', imgPos: 'center 52%',
         hero: `/img/miro/sargadouble.webp`,
         images: [`/img/miro/miro-sarga-ebedlo-cp.webp`,`/img/miro/miro-sarga-single-cp.webp`,`/img/miro/miro-sarga-konyha-cp.webp`,`/img/miro/miro-sarga-halak-cp.webp`,`/img/miro/miro-sarga-tv-cp.webp`,`/img/miro/sargafurdo.webp`],
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma', 'Mosógép'] },

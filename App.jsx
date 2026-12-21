@@ -113,7 +113,7 @@ export const APARTMENTS = {
         amenities: ['Kád', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Légkondicionálás', 'Parkolás'] },
       { id: 'lila', name: 'Lila Apartman', color: '#7B4D8E', beds: '4 fő · 50m² · emeleti', floor: '2 hálószobás',
         hero: `/img/dali/dalililaagyjoo.webp`,
-        images: [`/img/dali/dalililasingle.webp`,`/img/dali/dalililanappalijoo.webp`,`/img/dali/dalililakonyha.webp`],
+        images: [`/img/dali/dalililasingle.webp`,`/img/dali/dalililanappalijoo.webp`,`/img/dali/dalililakonyha.webp`,`/img/dali/dalililaalaprajz.webp`],
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
       { id: 'piros', name: 'Piros Stúdió', color: '#C0392B', beds: '2+1 fő · 30m² · földszinti · terasz', floor: 'Stúdió · zárható kertrészben', notice: { hu: '🚗 Parkolás az utcán, illetve a környező utcákban, ingyenesen (az udvarban nem tudunk parkolót biztosítani).', en: '🚗 Free parking on the street and in the surrounding streets (we cannot provide parking in the yard).', de: '🚗 Kostenloses Parken auf der Straße und in den umliegenden Straßen (im Hof können wir keinen Parkplatz anbieten).', pl: '🚗 Bezpłatne parkowanie na ulicy i w okolicznych ulicach (na podwórku nie możemy zapewnić miejsca parkingowego).', sk: '🚗 Bezplatné parkovanie na ulici a v okolitých uliciach (vo dvore nevieme zabezpečiť parkovanie).' },
         hero: `/img/dali/dalipirosjo.webp`,

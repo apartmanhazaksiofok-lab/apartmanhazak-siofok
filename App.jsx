@@ -5,7 +5,7 @@ import { LegalSection, legalText } from './legal.jsx';
 
 
 
-const T = {
+export const T = {
   hu: {
     flag: '🇭🇺',
     nav: { home: 'Főoldal', miro: 'Miro Ház', dali: 'Dali Ház', booking: 'Foglalás', area: 'Környék & Programok', galeria: 'Galéria', faq: 'GY.I.K.', contact: 'Kapcsolat' },
@@ -78,7 +78,7 @@ const T = {
   },
 };
 
-const APARTMENTS = {
+export const APARTMENTS = {
   miro: {
     name: 'Miro Ház', distance: '150m a szabad strandtól', description: 'Modern épület klasszikus részletekkel, 4 apartman két szinten.',
     exterior: `/img/miro/miro-kulso.webp`, priceFrom: '35 000 Ft/éj',
@@ -404,7 +404,7 @@ const REVIEWS = {
   ],
 };
 
-const REVIEWS_META = {
+export const REVIEWS_META = {
   miro: {
     score: 9.8,
     count: { hu: '23 értékelés', en: '23 reviews', de: '23 Bewertungen', pl: '23 opinii', sk: '23 hodnotení' },

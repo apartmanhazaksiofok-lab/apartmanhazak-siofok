@@ -121,7 +121,7 @@ export const APARTMENTS = {
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
       { id: 'zold', name: 'Zöld Apartman', color: '#2E7D32', beds: '2 fő · 40m² · földszinti · terasz', floor: 'Stúdió · különálló konyhával',
         hero: `/img/dali/dalizoldfotel.webp`,
-        images: [`/img/dali/dalizoldagy.webp`,`/img/dali/dalizoldagyjo.webp`,`/img/dali/dalizoldkonyhajo.webp`,`/img/dali/dalizoldfurdo.webp`,`/img/dali/dalizoldrelax.webp`,`/img/dali/dalisutogeto-2.webp`],
+        images: [`/img/dali/dalizoldagy.webp`,`/img/dali/dalizoldagyjo.webp`,`/img/dali/dalizoldnappali.webp`,`/img/dali/dalizoldagy2.webp`,`/img/dali/dalizoldasztal.webp`,`/img/dali/dalizoldkonyhajo.webp`,`/img/dali/dalizoldfurdo.webp`,`/img/dali/dalizoldrelax.webp`,`/img/dali/dalisutogeto-2.webp`,`/img/dali/dalizoldalaprajz.webp`],
         amenities: ['Kád', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma', 'Mosógép'] },
     ],
   },

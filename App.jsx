@@ -113,7 +113,7 @@ const APARTMENTS = {
         amenities: ['Kád', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Légkondicionálás', 'Parkolás'] },
       { id: 'lila', name: 'Lila Apartman', color: '#7B4D8E', beds: '4 fő · 50m² · emeleti', floor: '2 hálószobás',
         hero: `/img/dali/dalililaagyjoo.webp`,
-        images: [`/img/dali/dalililaagy.webp`,`/img/dali/dalililaagykeppeljo.webp`,`/img/dali/dalililasingle.webp`,`/img/dali/dalililanappalijoo.webp`,`/img/dali/dalililakonyha.webp`],
+        images: [`/img/dali/dalililasingle.webp`,`/img/dali/dalililanappalijoo.webp`,`/img/dali/dalililakonyha.webp`],
         amenities: ['Zuhanyzó', 'Felszerelt konyha', 'Mikró', 'Hűtő', 'Smart TV', 'Klíma'] },
       { id: 'piros', name: 'Piros Stúdió', color: '#C0392B', beds: '2+1 fő · 30m² · földszinti · terasz', floor: 'Stúdió · zárható kertrészben', notice: { hu: '🚫 Ehhez az apartmanhoz nem tudunk parkolóhelyet biztosítani.', en: '🚫 No parking space can be provided for this apartment.', de: '🚫 Für dieses Apartment kann kein Parkplatz angeboten werden.', pl: '🚫 Dla tego apartamentu nie zapewniamy miejsca parkingowego.', sk: '🚫 Pre tento apartmán nevieme zabezpečiť parkovanie.' },
         hero: `/img/dali/dalipirosjo.webp`,

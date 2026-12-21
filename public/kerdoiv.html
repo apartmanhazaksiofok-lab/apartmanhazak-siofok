@@ -53,6 +53,7 @@ input[type=radio]{position:absolute;opacity:0;width:1px;height:1px}
 label:has(:focus-visible),button:focus-visible,a:focus-visible,.txt:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .f{display:block;margin-top:18px;font-weight:500}
 .txt{display:block;width:100%;margin-top:6px;padding:12px 14px;font:400 17px/1.5 Jost,sans-serif;color:var(--navy);background:#fff;border:1.5px solid var(--line);border-radius:12px}
+::placeholder{color:#6b7488;opacity:1}
 textarea.txt{min-height:104px;resize:vertical}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 18px}
 .check{display:flex;gap:12px;align-items:flex-start;margin-top:16px;cursor:pointer}
@@ -96,11 +97,11 @@ footer a{color:#fff;display:inline-block;padding:8px 10px}
       <p class="err" id="err-star" role="alert" hidden></p>
     </fieldset>
 
-    <div class="block"><h2 data-t="detail"></h2><p class="hint" data-t="scale"></p><div id="rows"></div></div>
+    <div class="block"><h2 data-t="detail"></h2><p class="hint" data-t="scale"></p><div id="rows"></div>
+      <label class="f" for="improve" data-t="improve"></label><textarea class="txt" id="improve" maxlength="2000"></textarea></div>
 
     <div class="block"><h2 data-t="words"></h2>
       <label class="f" for="best" data-t="best"></label><textarea class="txt" id="best" maxlength="2000"></textarea>
-      <label class="f" for="improve" data-t="improve"></label><textarea class="txt" id="improve" maxlength="2000"></textarea>
       <label class="f" for="broken" data-t="broken"></label><textarea class="txt" id="broken" maxlength="1000"></textarea>
     </div>
 
@@ -146,7 +147,7 @@ const APTS = {
 };
 const RATE = ['clean', 'beds', 'kitchen', 'arrival', 'hosts', 'garden', 'match', 'value'];
 const REC = ['yes', 'maybe', 'no'];
-const SRC = ['booking', 'airbnb', 'szallas', 'web', 'friend', 'again', 'other'];
+const SRC = ['booking', 'airbnb', 'szallas', 'web', 'ai', 'friend', 'again', 'other'];
 
 const T = {
 hu: {
@@ -156,9 +157,9 @@ hu: {
   overall: 'Összességében hogy tetszett?', stars: ['Nem voltunk elégedettek', 'Lehetett volna jobb', 'Rendben volt', 'Jó volt', 'Nagyszerű volt'],
   detail: 'Mennyire volt elégedett ezekkel?', scale: '1 = egyáltalán nem, 5 = teljesen. Amire nincs válasza, hagyja üresen.',
   clean: 'Tisztaság', beds: 'Ágyak, kényelem', kitchen: 'Konyha és felszereltség', arrival: 'Érkezés és távozás menete', hosts: 'Kapcsolat a házigazdákkal', garden: 'Kert, grill, játszótér', match: 'Olyan volt, mint a képeken és a leírásban', value: 'Ár-érték arány',
-  words: 'Néhány szóban', best: 'Mi tetszett a legjobban?', improve: 'Mi hiányzott, min javítsunk?', broken: 'Elromlott vagy nem működött valami az apartmanban?',
+  words: 'Néhány szóban', best: 'Mi tetszett a legjobban?', improve: 'Ha valamire nem adott teljes pontszámot, kérjük, írja le címszavakban, mire figyeljünk jobban. Így tudjuk javítani a szolgáltatásunkat.', improveEx: 'Például: több edény, keményebb párna', broken: 'Elromlott vagy nem működött valami az apartmanban?',
   recommend: 'Ajánlana minket másoknak?', yes: 'Igen', maybe: 'Talán', no: 'Nem',
-  source: 'Hol talált ránk?', booking: 'Booking.com', airbnb: 'Airbnb', szallas: 'Szállás.hu', web: 'Google, honlap, Facebook', friend: 'Ismerős ajánlotta', again: 'Visszatérő vendég vagyok', other: 'Máshol',
+  source: 'Hol talált ránk?', booking: 'Booking.com', airbnb: 'Airbnb', szallas: 'Szállás.hu', web: 'Google, honlap, Facebook', ai: 'AI-kereső (pl. ChatGPT)', friend: 'Ismerős ajánlotta', again: 'Visszatérő vendég vagyok', other: 'Máshol',
   you: 'Elérhetőség', youHint: 'Nem kötelező, név nélkül is elküldheti.', name: 'Név', email: 'E-mail-cím',
   quote: 'Hozzájárulok, hogy a véleményemet a keresztnevemmel megjelenítsék a honlapon.', news: 'Kérek e-mailt a szezonális ajánlatokról. Bármikor leiratkozhatok.',
   send: 'Kérdőív elküldése', sending: 'Küldés…',
@@ -173,9 +174,9 @@ en: {
   overall: 'How did you like it overall?', stars: ['We were not satisfied', 'Could have been better', 'It was fine', 'It was good', 'It was great'],
   detail: 'How satisfied were you with these?', scale: '1 = not at all, 5 = completely. Skip anything that did not apply.',
   clean: 'Cleanliness', beds: 'Beds and comfort', kitchen: 'Kitchen and equipment', arrival: 'Check-in and check-out', hosts: 'Contact with the hosts', garden: 'Garden, grill, playground', match: 'Matched the photos and description', value: 'Value for money',
-  words: 'In a few words', best: 'What did you like best?', improve: 'What was missing, what should we improve?', broken: 'Was anything in the apartment broken or not working?',
+  words: 'In a few words', best: 'What did you like best?', improve: 'If you did not give full marks for something, please note in a few keywords what we should pay more attention to. This helps us improve our service.', improveEx: 'For example: more cookware, firmer pillows', broken: 'Was anything in the apartment broken or not working?',
   recommend: 'Would you recommend us?', yes: 'Yes', maybe: 'Maybe', no: 'No',
-  source: 'How did you find us?', booking: 'Booking.com', airbnb: 'Airbnb', szallas: 'Szallas.hu', web: 'Google, website, Facebook', friend: 'Recommended by a friend', again: 'I am a returning guest', other: 'Other',
+  source: 'How did you find us?', booking: 'Booking.com', airbnb: 'Airbnb', szallas: 'Szallas.hu', web: 'Google, website, Facebook', ai: 'AI assistant (e.g. ChatGPT)', friend: 'Recommended by a friend', again: 'I am a returning guest', other: 'Other',
   you: 'Your contact details', youHint: 'Optional. You can also send this anonymously.', name: 'Name', email: 'E-mail address',
   quote: 'I agree that my review may be shown on the website with my first name.', news: 'Please e-mail me seasonal offers. I can unsubscribe at any time.',
   send: 'Send survey', sending: 'Sending…',
@@ -190,9 +191,9 @@ de: {
   overall: 'Wie hat es Ihnen insgesamt gefallen?', stars: ['Wir waren nicht zufrieden', 'Hätte besser sein können', 'Es war in Ordnung', 'Es war gut', 'Es war großartig'],
   detail: 'Wie zufrieden waren Sie damit?', scale: '1 = gar nicht, 5 = vollkommen. Was nicht zutrifft, lassen Sie einfach frei.',
   clean: 'Sauberkeit', beds: 'Betten und Komfort', kitchen: 'Küche und Ausstattung', arrival: 'Ablauf von An- und Abreise', hosts: 'Kontakt mit den Gastgebern', garden: 'Garten, Grill, Spielplatz', match: 'Entsprach den Fotos und der Beschreibung', value: 'Preis-Leistungs-Verhältnis',
-  words: 'In ein paar Worten', best: 'Was hat Ihnen am besten gefallen?', improve: 'Was hat gefehlt, was sollen wir verbessern?', broken: 'War im Apartment etwas kaputt oder funktionierte nicht?',
+  words: 'In ein paar Worten', best: 'Was hat Ihnen am besten gefallen?', improve: 'Falls Sie irgendwo nicht die volle Punktzahl vergeben haben: Bitte notieren Sie in Stichworten, worauf wir besser achten sollen. So können wir unseren Service verbessern.', improveEx: 'Zum Beispiel: mehr Geschirr, festere Kissen', broken: 'War im Apartment etwas kaputt oder funktionierte nicht?',
   recommend: 'Würden Sie uns weiterempfehlen?', yes: 'Ja', maybe: 'Vielleicht', no: 'Nein',
-  source: 'Wie haben Sie uns gefunden?', booking: 'Booking.com', airbnb: 'Airbnb', szallas: 'Szallas.hu', web: 'Google, Website, Facebook', friend: 'Empfehlung von Bekannten', again: 'Ich war schon einmal hier', other: 'Anders',
+  source: 'Wie haben Sie uns gefunden?', booking: 'Booking.com', airbnb: 'Airbnb', szallas: 'Szallas.hu', web: 'Google, Website, Facebook', ai: 'KI-Suche (z. B. ChatGPT)', friend: 'Empfehlung von Bekannten', again: 'Ich war schon einmal hier', other: 'Anders',
   you: 'Ihre Kontaktdaten', youHint: 'Freiwillig. Sie können den Fragebogen auch anonym absenden.', name: 'Name', email: 'E-Mail-Adresse',
   quote: 'Ich bin einverstanden, dass meine Bewertung mit meinem Vornamen auf der Website erscheint.', news: 'Ich möchte saisonale Angebote per E-Mail erhalten. Eine Abmeldung ist jederzeit möglich.',
   send: 'Fragebogen absenden', sending: 'Wird gesendet…',
@@ -207,9 +208,9 @@ pl: {
   overall: 'Jak ogólnie oceniają Państwo pobyt?', stars: ['Nie byliśmy zadowoleni', 'Mogło być lepiej', 'Było w porządku', 'Było dobrze', 'Było wspaniale'],
   detail: 'Jak bardzo byli Państwo zadowoleni?', scale: '1 = wcale, 5 = całkowicie. Jeśli coś Państwa nie dotyczy, prosimy zostawić puste.',
   clean: 'Czystość', beds: 'Łóżka i wygoda', kitchen: 'Kuchnia i wyposażenie', arrival: 'Przebieg przyjazdu i wyjazdu', hosts: 'Kontakt z gospodarzami', garden: 'Ogród, grill, plac zabaw', match: 'Zgodność ze zdjęciami i opisem', value: 'Stosunek jakości do ceny',
-  words: 'W kilku słowach', best: 'Co podobało się najbardziej?', improve: 'Czego brakowało, co powinniśmy poprawić?', broken: 'Czy coś w apartamencie było zepsute lub nie działało?',
+  words: 'W kilku słowach', best: 'Co podobało się najbardziej?', improve: 'Jeśli coś nie otrzymało od Państwa pełnej liczby punktów, prosimy napisać w kilku hasłach, na co powinniśmy zwrócić większą uwagę. Dzięki temu możemy ulepszać nasze usługi.', improveEx: 'Na przykład: więcej naczyń, twardsze poduszki', broken: 'Czy coś w apartamencie było zepsute lub nie działało?',
   recommend: 'Czy poleciliby nas Państwo innym?', yes: 'Tak', maybe: 'Może', no: 'Nie',
-  source: 'Jak nas Państwo znaleźli?', booking: 'Booking.com', airbnb: 'Airbnb', szallas: 'Szallas.hu', web: 'Google, strona, Facebook', friend: 'Polecenie znajomych', again: 'To był kolejny pobyt u Was', other: 'Inaczej',
+  source: 'Jak nas Państwo znaleźli?', booking: 'Booking.com', airbnb: 'Airbnb', szallas: 'Szallas.hu', web: 'Google, strona, Facebook', ai: 'Wyszukiwarka AI (np. ChatGPT)', friend: 'Polecenie znajomych', again: 'To był kolejny pobyt u Was', other: 'Inaczej',
   you: 'Dane kontaktowe', youHint: 'Nieobowiązkowe. Ankietę można wysłać anonimowo.', name: 'Imię i nazwisko', email: 'Adres e-mail',
   quote: 'Zgadzam się na opublikowanie mojej opinii na stronie z moim imieniem.', news: 'Chcę otrzymywać e-mailem oferty sezonowe. Mogę zrezygnować w każdej chwili.',
   send: 'Wyślij ankietę', sending: 'Wysyłanie…',
@@ -224,9 +225,9 @@ sk: {
   overall: 'Ako sa vám páčilo celkovo?', stars: ['Neboli sme spokojní', 'Mohlo to byť lepšie', 'Bolo to v poriadku', 'Bolo to dobré', 'Bolo to skvelé'],
   detail: 'Ako ste boli spokojní s týmto?', scale: '1 = vôbec nie, 5 = úplne. Čo sa vás netýka, nechajte prázdne.',
   clean: 'Čistota', beds: 'Postele a pohodlie', kitchen: 'Kuchyňa a vybavenie', arrival: 'Priebeh príchodu a odchodu', hosts: 'Komunikácia s hostiteľmi', garden: 'Záhrada, gril, ihrisko', match: 'Zodpovedalo fotkám a opisu', value: 'Pomer ceny a kvality',
-  words: 'Pár slovami', best: 'Čo sa vám páčilo najviac?', improve: 'Čo chýbalo, čo máme zlepšiť?', broken: 'Bolo v apartmáne niečo pokazené alebo nefunkčné?',
+  words: 'Pár slovami', best: 'Čo sa vám páčilo najviac?', improve: 'Ak ste niečomu nedali plný počet bodov, napíšte nám, prosím, heslovite, na čo si máme dať väčší pozor. Pomôže nám to zlepšiť naše služby.', improveEx: 'Napríklad: viac riadu, tvrdšie vankúše', broken: 'Bolo v apartmáne niečo pokazené alebo nefunkčné?',
   recommend: 'Odporučili by ste nás?', yes: 'Áno', maybe: 'Možno', no: 'Nie',
-  source: 'Ako ste nás našli?', booking: 'Booking.com', airbnb: 'Airbnb', szallas: 'Szallas.hu', web: 'Google, web, Facebook', friend: 'Odporúčanie známych', again: 'Už sme u vás boli', other: 'Inak',
+  source: 'Ako ste nás našli?', booking: 'Booking.com', airbnb: 'Airbnb', szallas: 'Szallas.hu', web: 'Google, web, Facebook', ai: 'AI vyhľadávač (napr. ChatGPT)', friend: 'Odporúčanie známych', again: 'Už sme u vás boli', other: 'Inak',
   you: 'Kontaktné údaje', youHint: 'Nepovinné. Dotazník môžete poslať aj anonymne.', name: 'Meno', email: 'E-mailová adresa',
   quote: 'Súhlasím, aby sa moje hodnotenie zobrazilo na webe s mojím krstným menom.', news: 'Chcem dostávať e-mailom sezónne ponuky. Odhlásiť sa môžem kedykoľvek.',
   send: 'Odoslať dotazník', sending: 'Odosiela sa…',
@@ -262,6 +263,7 @@ const setLang = (l) => {
   document.documentElement.lang = l;
   document.title = T[l].title;
   for (const e of document.querySelectorAll('[data-t]')) e.textContent = T[l][e.dataset.t];
+  $('improve').placeholder = T[l].improveEx;
   for (const b of $('langs').children) b.setAttribute('aria-pressed', b.dataset.l === l);
   T[l].stars.forEach((w, n) => $(`star-${n + 1}`).setAttribute('aria-label', `${n + 1}/5, ${w}`));
   for (const e of document.querySelectorAll('.err')) e.hidden = true;
@@ -287,7 +289,7 @@ const report = () => {
   const h = T.hu, apt = picked('apt'), house = APTS.miro.some(([a]) => a === apt) ? h.miro : h.dali, v = (id) => $(id).value.trim();
   const r = { _subject: `Vendég-kérdőív: ${house}, ${h[apt]}, ${picked('star')}/5`, Apartman: `${house}, ${h[apt]}`, 'Összesített értékelés': `${picked('star')}/5` };
   for (const k of RATE) r[h[k]] = picked(k) ? `${picked(k)}/5` : '-';
-  r[h.best] = v('best') || '-'; r[h.improve] = v('improve') || '-'; r[h.broken] = v('broken') || '-';
+  r[h.best] = v('best') || '-'; r['Mire figyeljünk jobban'] = v('improve') || '-'; r[h.broken] = v('broken') || '-';
   r[h.recommend] = h[picked('recommend')] || '-'; r[h.source] = h[picked('source')] || '-';
   r['Név'] = v('name') || '-';
   if (v('email')) r.email = v('email');

@@ -9,7 +9,7 @@ export const EQUIPMENT = {
       { icon: '🍳', name: 'Konyhai eszközök és felszerelés', items: ['Elektromos főzőlap', 'Mikrohullámú sütő', 'Hűtőszekrény kis fagyasztó résszel', 'Vízforraló kanna', 'Kotyogós kávéfőző', 'Lábos (3 db)', 'Serpenyő', 'Tálaló tál, tálca', 'Szűrő', 'Merőkanál, tálaló kiszedők', 'Étkészlet kistányérral', 'Savanyús tál', 'Evőeszközök', 'Vizes pohár, söröspohár', 'Bögre, kávés csésze', 'Éles kés, vágódeszka, hámozó', 'Bor- és sörnyitó'] },
       { icon: '🛏️', name: 'Textíliák', items: ['Ágynemű, ágyneműhuzat, párna', 'Törölköző', 'Kéztörlő', 'Fürdőszoba szőnyeg (1 db)', 'Konyharuha'] },
       { icon: '🧽', name: 'Takarító eszközök', items: ['Szemeteszsák', 'Mosogatószivacs, mosogatószer', 'Tisztítószer készlet', 'Felmosó és seprű készlet', 'Ruhaszárító'] },
-      { icon: '📺', name: 'Szórakozás', items: ['Okos TV (saját streaming fiók csatlakoztatható)', 'Ingyenes WiFi'] },
+      { icon: '📺', name: 'Szórakozás', items: ['Okos TV (saját streaming fiók csatlakoztatható)', 'Ingyenes WiFi', 'Társasjátékok', 'Gyerekjátékok'] },
     ],
   },
   en: {
@@ -19,7 +19,7 @@ export const EQUIPMENT = {
       { icon: '🍳', name: 'Kitchen', items: ['Electric hob', 'Microwave', 'Fridge with small freezer', 'Electric kettle', 'Moka pot coffee maker', 'Saucepans (3)', 'Frying pan', 'Serving dish, tray', 'Colander', 'Ladle, serving spoons', 'Dinner set with side plates', 'Small bowls', 'Cutlery', 'Water and beer glasses', 'Mugs, coffee cups', 'Sharp knife, chopping board, peeler', 'Bottle and wine opener'] },
       { icon: '🛏️', name: 'Linen', items: ['Bedding, duvet covers, pillows', 'Bath towels', 'Hand towels', 'Bath mat (1)', 'Tea towel'] },
       { icon: '🧽', name: 'Cleaning', items: ['Bin bags', 'Sponge, washing-up liquid', 'Cleaning products', 'Mop and broom set', 'Clothes drying rack'] },
-      { icon: '📺', name: 'Entertainment', items: ['Smart TV (connect your own streaming account)', 'Free WiFi'] },
+      { icon: '📺', name: 'Entertainment', items: ['Smart TV (connect your own streaming account)', 'Free WiFi', 'Board games', "Children's toys"] },
     ],
   },
   de: {
@@ -29,7 +29,7 @@ export const EQUIPMENT = {
       { icon: '🍳', name: 'Küche', items: ['Elektrisches Kochfeld', 'Mikrowelle', 'Kühlschrank mit kleinem Gefrierfach', 'Wasserkocher', 'Espressokocher (Mokka)', 'Töpfe (3)', 'Pfanne', 'Servierschüssel, Tablett', 'Sieb', 'Schöpfkelle, Vorlegebesteck', 'Geschirr mit kleinen Tellern', 'Kleine Schüsseln', 'Besteck', 'Wasser- und Biergläser', 'Becher, Kaffeetassen', 'Scharfes Messer, Schneidebrett, Schäler', 'Flaschen- und Weinöffner'] },
       { icon: '🛏️', name: 'Textilien', items: ['Bettwäsche, Bezüge, Kissen', 'Handtücher', 'Gästehandtücher', 'Badematte (1)', 'Geschirrtuch'] },
       { icon: '🧽', name: 'Reinigung', items: ['Müllbeutel', 'Schwamm, Spülmittel', 'Reinigungsmittel', 'Wisch- und Besenset', 'Wäscheständer'] },
-      { icon: '📺', name: 'Unterhaltung', items: ['Smart-TV (eigenes Streaming-Konto möglich)', 'Kostenloses WLAN'] },
+      { icon: '📺', name: 'Unterhaltung', items: ['Smart-TV (eigenes Streaming-Konto möglich)', 'Kostenloses WLAN', 'Gesellschaftsspiele', 'Kinderspielzeug'] },
     ],
   },
   pl: {
@@ -39,7 +39,7 @@ export const EQUIPMENT = {
       { icon: '🍳', name: 'Kuchnia', items: ['Płyta elektryczna', 'Mikrofalówka', 'Lodówka z małym zamrażalnikiem', 'Czajnik elektryczny', 'Kawiarka', 'Garnki (3)', 'Patelnia', 'Półmisek, taca', 'Durszlak', 'Chochla, łyżki do serwowania', 'Zastawa z talerzykami', 'Miseczki', 'Sztućce', 'Szklanki do wody i piwa', 'Kubki, filiżanki', 'Ostry nóż, deska, obieraczka', 'Otwieracz do butelek i wina'] },
       { icon: '🛏️', name: 'Tekstylia', items: ['Pościel, poszwy, poduszki', 'Ręczniki', 'Ręczniki do rąk', 'Dywanik łazienkowy (1)', 'Ścierka kuchenna'] },
       { icon: '🧽', name: 'Sprzątanie', items: ['Worki na śmieci', 'Gąbka, płyn do naczyń', 'Środki czystości', 'Mop i zmiotka', 'Suszarka na pranie'] },
-      { icon: '📺', name: 'Rozrywka', items: ['Smart TV (możliwość podłączenia własnego konta streamingowego)', 'Bezpłatne WiFi'] },
+      { icon: '📺', name: 'Rozrywka', items: ['Smart TV (możliwość podłączenia własnego konta streamingowego)', 'Bezpłatne WiFi', 'Gry planszowe', 'Zabawki dla dzieci'] },
     ],
   },
   sk: {
@@ -49,7 +49,7 @@ export const EQUIPMENT = {
       { icon: '🍳', name: 'Kuchyňa', items: ['Elektrická varná doska', 'Mikrovlnná rúra', 'Chladnička s malým mrazničkou', 'Rýchlovarná kanvica', 'Moka kávovar', 'Hrnce (3)', 'Panvica', 'Servírovacia misa, podnos', 'Sitko', 'Naberačka, servírovacie lyžice', 'Jedálenská súprava s tanierikmi', 'Misky', 'Príbory', 'Poháre na vodu a pivo', 'Hrnčeky, šálky na kávu', 'Ostrý nôž, doska, škrabka', 'Otvárač na fľaše a víno'] },
       { icon: '🛏️', name: 'Textílie', items: ['Posteľná bielizeň, obliečky, vankúše', 'Uteráky', 'Uteráky na ruky', 'Kúpeľňová predložka (1)', 'Utierka'] },
       { icon: '🧽', name: 'Upratovanie', items: ['Vrecia na odpad', 'Špongia, prostriedok na riad', 'Čistiace prostriedky', 'Mop a metla', 'Sušiak na prádlo'] },
-      { icon: '📺', name: 'Zábava', items: ['Smart TV (možno pripojiť vlastný streamingový účet)', 'Bezplatné WiFi'] },
+      { icon: '📺', name: 'Zábava', items: ['Smart TV (možno pripojiť vlastný streamingový účet)', 'Bezplatné WiFi', 'Spoločenské hry', 'Detské hračky'] },
     ],
   },
 };
